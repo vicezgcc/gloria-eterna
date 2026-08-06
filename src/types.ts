@@ -85,7 +85,7 @@ export interface Player {
   tournamentMvpIn: MajorTournament[];
   oneClubMan: boolean;
   rating: number;
-  ratingSource?: "ea_fc_26" | "balanced_model" | "historical_peak" | "curated" | "market_value" | "historical" | "career_balance";
+  ratingSource?: "ea_fc_26" | "balanced_model" | "historical_peak" | "curated" | "market_value" | "historical" | "career_balance" | "curated_general" | "general_balance_v2" | "duplicate_synced";
   currentClub?: string | null;
   currentSquad?: boolean;
   dataStatus: "reviewed" | "advanced" | "basic";

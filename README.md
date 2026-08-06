@@ -1,4 +1,4 @@
-# Gloria Eterna — versión 4.8.0
+# Gloria Eterna v4.10 — valoración general revisada
 
 Juego web gratuito de draft histórico, conocimiento futbolístico y simulación eliminatoria, construido con React, TypeScript y Vite.
 
@@ -36,7 +36,7 @@ npm run dev
 
 ## Valoraciones
 
-La escala es 70-99 y representa la carrera general: referencias de EA SPORTS FC, nivel de clubes, internacionalidades, títulos y méritos verificables. Hay 1.658 jugadores con 82+ y 157 con 90+. Las valoraciones de los 6.942 perfiles conservados desde v4.5 permanecen sin cambios; 58 perfiles de baja relevancia fueron sustituidos por jugadores de alta probabilidad de selección. Consulta `RATING-AUDIT-FINAL.json`.
+La escala es 70-99. Para futbolistas activos representa su nivel general reciente; para retirados, su pico y jerarquía histórica. Los títulos colectivos son un ajuste secundario y ya no elevan automáticamente la media. Se recalcularon los 7.000 perfiles: 6.449 medias cambiaron, 596 jugadores quedaron con 82+ y 185 con 90+. Jude Bellingham queda en 88 y Nicolás Otamendi en 83. Consulta `RATING-AUDIT-v4.10.json` y `RATING-AUDIT-FINAL.json`.
 
 ## Torneo y simulación
 
@@ -90,6 +90,18 @@ Los escudos con corrección manual usan primero el archivo exacto aprobado; el r
 Consulta `FINAL-VERIFICATION-REPORT-v4.5.md`, `RATING-AUDIT-FINAL.json` y `ACCESSIBLE-CONDITIONS-REPORT-v4.5.json`.
 
 
+
+
+## v4.10.0 — valoración general revisada
+
+- Nueva fórmula que prioriza nivel individual y jerarquía futbolística sobre títulos colectivos.
+- 6.449 de 7.000 medias fueron recalibradas.
+- Jude Bellingham: 82 → 88.
+- Nicolás Otamendi: 92 → 83.
+- Se corrigieron figuras actuales infravaloradas como Saka, Palmer, Raphinha, Wirtz, Musiala, Pedri y Kvaratskhelia.
+- Se redujeron casos sobrevalorados por palmarés, como Danilo, Pavard, Giroud y otros ganadores de títulos con rol secundario.
+- Duplicados probables comparten la misma media para evitar contradicciones.
+- La regeneración es reproducible mediante `rating-baseline-v4.9.1.json`, `rating-anchors.json` y `npm run balance:ratings`.
 
 ## v4.8.0 — bloqueo de condición, goleadores y revisión de jugadores
 

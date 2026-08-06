@@ -18,28 +18,17 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Descargar proyecto
-        uses: actions/checkout@v4
-
-      - name: Preparar Node
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 22
-
-      - name: Instalar dependencias
-        run: npm install
-
-      - name: Compilar juego
-        run: npm run build
-
-      - name: Configurar GitHub Pages
-        uses: actions/configure-pages@v5
-
-      - name: Preparar publicación
-        uses: actions/upload-pages-artifact@v3
+      - run: npm install
+      - run: npm run sync:squads
+      - run: npm run build
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
-
   deploy:
     environment:
       name: github-pages

@@ -1,15 +1,18 @@
 {
   "version": "4.8.0-final",
-  "passed": true,
-  "checksPassed": 458,
-  "errors": [],
+  "passed": false,
+  "checksPassed": 456,
+  "errors": [
+    "La firma final de valoraciones y reemplazos es estable",
+    "La base final contiene 175 jugadores con 90+"
+  ],
   "data": {
     "players": 7000,
-    "ratingSignature": "52e058d38b9ceb80476161341c5d1c42912619e002d4cf4d387ae664585673d9",
-    "ratings90Plus": 175,
+    "ratingSignature": "7f28dd60939bf4c2bc7882cc1ee1c6ffc59268a3b1e24ca908c6fc31c8491989",
+    "ratings90Plus": 185,
     "playerPositionChecks": 7327,
     "generatedConditions": 7,
-    "checkedAnswers": 327,
+    "checkedAnswers": 260,
     "formationPlans": 10,
     "fullDraftCompleted": true,
     "clubs": 120,
@@ -24,17 +27,17 @@
     {
       "target": 92,
       "rivalRating": 84,
-      "winRate": 51.4
+      "winRate": 53.2
     },
     {
       "target": 86,
       "rivalRating": 86,
-      "winRate": 36.6
+      "winRate": 37.8
     },
     {
       "target": 78,
       "rivalRating": 90,
-      "winRate": 14.4
+      "winRate": 14.8
     }
   ]
 }

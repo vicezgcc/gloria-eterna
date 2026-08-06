@@ -689,3 +689,122 @@ body::before {
 @media (max-width: 760px) {
   .match-scorers { grid-template-columns: 1fr; }
 }
+
+/* v4.9 — experiencia móvil real */
+@media (max-width: 980px) {
+  html, body, #root { width: 100%; max-width: 100%; overflow-x: hidden; }
+  .game-page, .tournament-page, .result-page { width: 100%; overflow-x: hidden; }
+
+  .game-header {
+    width: 100%;
+    max-width: none;
+    height: auto;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 10px;
+    padding: 10px 12px;
+  }
+  .game-club { min-width: 0; gap: 9px; }
+  .game-club div { min-width: 0; }
+  .game-club strong { max-width: 46vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 15px; }
+  .game-time { grid-column: 1 / -1; grid-row: 2; width: 100%; }
+  .game-time strong { font-size: 25px; }
+  .game-count { grid-column: 2; grid-row: 1; align-self: center; }
+
+  .game-layout {
+    width: 100%;
+    max-width: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px;
+  }
+  .condition-panel { order: 1; width: 100%; min-height: 0; align-self: stretch; box-shadow: 5px 5px 0 #090c1e; }
+  .squad-board { order: 2; width: 100%; min-width: 0; box-shadow: 5px 5px 0 #090c1e; }
+  .game-sidebar {
+    order: 3;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-self: stretch;
+    box-shadow: 5px 5px 0 #090c1e;
+  }
+  .game-sidebar section { min-width: 0; padding: 14px 12px; border-right: 2px solid var(--navy); border-bottom: 2px solid var(--navy); }
+  .game-sidebar section:nth-child(even) { border-right: 0; }
+  .game-sidebar section button { grid-template-columns: 28px minmax(0, 1fr) auto; }
+  .game-sidebar section button span { min-width: 0; }
+  .exit-game { grid-column: 1 / -1; width: calc(100% - 24px); margin: 12px; min-height: 46px; }
+
+  .condition-top { min-height: 64px; padding: 9px 12px; }
+  .condition-body { padding: 18px 14px; }
+  .condition-body h2 { min-height: 0; margin: 10px 0 14px; font-size: clamp(26px, 8vw, 34px); }
+  .condition-meta { display: grid; grid-template-columns: 1fr; gap: 7px; font-size: 8px; }
+  .condition-body input { height: 48px; font-size: 16px; }
+  .condition-panel footer { flex-wrap: wrap; padding: 10px 12px; }
+
+  .squad-heading { gap: 10px; padding: 10px 12px; }
+  .squad-heading h2 { font-size: 21px; }
+  .squad-heading > span { max-width: 45%; text-align: right; }
+  .pitch { height: min(520px, 123vw); min-height: 430px; margin: 10px; border-radius: 18px; }
+  .player-slot { width: 51px; min-height: 49px; padding: 3px; border-width: 2px; box-shadow: 4px 4px 0 rgba(12,44,39,.45); }
+  .player-slot.filled { width: 63px; min-height: 55px; box-shadow: 4px 4px 0 rgba(18,22,47,.65); }
+  .player-slot strong { font-size: 16px; }
+  .player-slot span, .player-slot small { font-size: 6.5px; }
+  .player-rating { min-width: 26px; min-height: 21px; font-size: 13px !important; }
+  .bench { padding: 0 10px 12px; }
+  .bench-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; }
+  .bench-grid button { min-width: 0; min-height: 58px; padding: 3px; }
+  .bench-grid span { font-size: 6.5px; }
+
+  .tournament-header {
+    width: 100%;
+    max-width: none;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 10px;
+    padding: 10px 12px;
+  }
+  .round-title { grid-column: 1 / -1; grid-row: 2; }
+  .aggregate-box { min-width: 105px; padding: 8px 10px; }
+  .tournament-layout { width: 100%; max-width: none; grid-template-columns: 1fr; padding: 10px; }
+  .match-center { min-width: 0; min-height: 0; }
+  .match-teams { grid-template-columns: minmax(0, 1fr) 108px minmax(0, 1fr); padding: 12px 5px; }
+  .match-teams strong { max-width: 30vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .match-score > strong { font-size: 28px; }
+  .match-clock { width: 92px; padding: 6px; }
+  .match-clock b { font-size: 22px; }
+  .match-preview-card, .match-summary, .cooling-card, .penalty-card, .interactive-event { margin: 12px; padding: 18px 12px; }
+  .tournament-message, .match-scorers { margin-inline: 12px; }
+  .goal-grid { width: min(320px, 88vw); }
+  .chance-feedback { width: 100%; }
+  .sub-grid { grid-template-columns: 1fr; }
+  .timeline-panel { max-height: 300px; }
+
+  .result-page { padding: 12px; }
+  .result-shell { width: 100%; grid-template-columns: 1fr; gap: 12px; }
+  .result-team-panel, .result-main-panel { width: 100%; box-shadow: 5px 5px 0 var(--navy); }
+  .result-team-panel { position: static; padding: 16px 14px; }
+  .result-main-panel { padding: 22px 14px; }
+  .result-main-panel h1 { font-size: clamp(48px, 16vw, 70px); }
+  .result-stats, .tournament-final-stats { grid-template-columns: repeat(2, 1fr); }
+  .result-stats div + div, .tournament-final-stats div + div { border-left: 0; }
+  .result-stats div:nth-child(even), .tournament-final-stats div:nth-child(even) { border-left: 2px solid var(--navy); }
+  .result-stats div:nth-child(n+3), .tournament-final-stats div:nth-child(n+3) { border-top: 2px solid var(--navy); }
+}
+
+@media (max-width: 480px) {
+  .game-layout { padding: 8px; gap: 9px; }
+  .game-sidebar { grid-template-columns: 1fr; }
+  .game-sidebar section, .game-sidebar section:nth-child(even) { border-right: 0; }
+  .hearts span { width: 38px; height: 36px; }
+  .pitch { min-height: 410px; height: 118vw; margin: 8px; }
+  .player-slot { width: 47px; min-height: 47px; }
+  .player-slot.filled { width: 58px; min-height: 53px; }
+  .bench-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .bench-title { align-items: flex-end; }
+  .condition-top { grid-template-columns: 32px minmax(0, 1fr) auto; }
+  .condition-top > span { width: 30px; height: 30px; }
+  .condition-top strong { display: block; max-width: 55vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .match-crest { width: 48px; height: 48px; }
+  .match-teams { grid-template-columns: minmax(0, 1fr) 96px minmax(0, 1fr); }
+  .result-team-header { grid-template-columns: 68px 1fr; }
+  .result-club-crest.large { width: 68px; height: 68px; }
+}

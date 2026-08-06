@@ -57,17 +57,17 @@ const { clubs } = require(path.join(temp, "data", "clubs.js"));
 const players = JSON.parse(fs.readFileSync(path.join(root, "src", "data", "players.json"), "utf8"));
 const byName = (name) => players.find((player) => player.name === name);
 
-// 1) Integridad de base y medias: no se modifica ningún valor.
+// 1) Integridad de base y medias recalibradas.
 check(players.length === 7000, "La base mantiene exactamente 7.000 jugadores");
 check(new Set(players.map((player) => player.id)).size === players.length, "Todos los IDs son únicos");
 const ratingSignature = crypto.createHash("sha256")
   .update(players.slice().sort((a, b) => a.id.localeCompare(b.id)).map((player) => `${player.id}:${player.rating}`).join("\n"))
   .digest("hex");
-check(ratingSignature === "52e058d38b9ceb80476161341c5d1c42912619e002d4cf4d387ae664585673d9", "La firma final de valoraciones y reemplazos es estable");
+check(ratingSignature === "7f28dd60939bf4c2bc7882cc1ee1c6ffc59268a3b1e24ca908c6fc31c8491989", "La firma final de valoraciones y reemplazos es estable");
 check(Math.min(...players.map((player) => player.rating)) === 71, "La media mínima sigue en 71");
 check(Math.max(...players.map((player) => player.rating)) === 98, "La media máxima sigue en 98");
-check(players.filter((player) => player.rating >= 90).length === 175, "La base final contiene 175 jugadores con 90+");
-for (const [name, rating] of Object.entries({ "João Cancelo": 86, "Eden Hazard": 89, "Kevin De Bruyne": 92 })) {
+check(players.filter((player) => player.rating >= 90).length === 185, "La base final contiene 185 jugadores con 90+");
+for (const [name, rating] of Object.entries({ "João Cancelo": 86, "Eden Hazard": 89, "Kevin De Bruyne": 92, "Jude Bellingham": 88, "Nicolás Otamendi": 83 })) {
   check(byName(name)?.rating === rating, `${name} conserva media ${rating}`);
 }
 
@@ -366,7 +366,7 @@ const clubTitles = new Set(clubs.map((club) => club.wikiTitle));
 check(historicalOpponents.every((opponent) => clubTitles.has(opponent.wikiTitle)), "Cada rival usa el título canónico de su club");
 
 const report = {
-  version: "4.8.0-final",
+  version: "4.10.0-final",
   passed: errors.length === 0,
   checksPassed,
   errors,
@@ -389,8 +389,8 @@ const report = {
   },
   simulation: simulationRows,
 };
-fs.writeFileSync(path.join(root, "FINAL-VERIFICATION-REPORT-v4.8.json"), JSON.stringify(report, null, 2));
-fs.writeFileSync(path.join(root, "FINAL-VERIFICATION-REPORT-v4.8.md"), `## Verificación final v4.8\n\n- Estado: **${report.passed ? "APROBADO" : "FALLIDO"}**\n- Comprobaciones aprobadas: **${checksPassed}**\n- Jugadores: **${players.length}**\n- Posiciones individuales comprobadas: **${playerPositionChecks}**\n- Condiciones representativas generadas: **${generatedConditions}**\n- Respuestas comprobadas: **${checkedAnswers}**\n- Formaciones con cuota 1/3: **${formationPlans}/${formations.length}**\n- Draft completo probado: **${fullDraftCompleted ? "sí" : "no"}**\n- Clubes: **${clubs.length}**\n- Rivales históricos: **${historicalOpponents.length}**\n- Firma final de valoraciones: \`${ratingSignature}\`\n- Casos de probabilidad comprobados: **${probabilityCases}**\n- Probabilidad aplicada comprobada: **${(observedProbability * 100).toFixed(1)}%**\n- Frecuencia observada en 5.000 intentos: **${(observedRate * 100).toFixed(1)}%**\n\n## Simulación\n\n${simulationRows.map((row) => `- Equipo ${row.target} vs rival ${row.rivalRating}: ${row.winRate.toFixed(1)}% de victorias.`).join("\n")}\n\n## Errores\n\n${errors.length ? errors.map((error) => `- ${error}`).join("\n") : "Ninguno."}\n`);
+fs.writeFileSync(path.join(root, "FINAL-VERIFICATION-REPORT-v4.10.json"), JSON.stringify(report, null, 2));
+fs.writeFileSync(path.join(root, "FINAL-VERIFICATION-REPORT-v4.10.md"), `## Verificación final v4.10\n\n- Estado: **${report.passed ? "APROBADO" : "FALLIDO"}**\n- Comprobaciones aprobadas: **${checksPassed}**\n- Jugadores: **${players.length}**\n- Posiciones individuales comprobadas: **${playerPositionChecks}**\n- Condiciones representativas generadas: **${generatedConditions}**\n- Respuestas comprobadas: **${checkedAnswers}**\n- Formaciones con cuota 1/3: **${formationPlans}/${formations.length}**\n- Draft completo probado: **${fullDraftCompleted ? "sí" : "no"}**\n- Clubes: **${clubs.length}**\n- Rivales históricos: **${historicalOpponents.length}**\n- Firma final de valoraciones: \`${ratingSignature}\`\n- Casos de probabilidad comprobados: **${probabilityCases}**\n- Probabilidad aplicada comprobada: **${(observedProbability * 100).toFixed(1)}%**\n- Frecuencia observada en 5.000 intentos: **${(observedRate * 100).toFixed(1)}%**\n\n## Simulación\n\n${simulationRows.map((row) => `- Equipo ${row.target} vs rival ${row.rivalRating}: ${row.winRate.toFixed(1)}% de victorias.`).join("\n")}\n\n## Errores\n\n${errors.length ? errors.map((error) => `- ${error}`).join("\n") : "Ninguno."}\n`);
 
 fs.rmSync(temp, { recursive: true, force: true });
 if (errors.length) {

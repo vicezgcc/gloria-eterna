@@ -1,0 +1,1013 @@
+{
+  "version": "4.10.0",
+  "players": 7000,
+  "changed": 6449,
+  "unchanged": 551,
+  "minimum": 71,
+  "maximum": 98,
+  "average": 75.21,
+  "median": 74,
+  "over82": 596,
+  "over90": 185,
+  "distribution": {
+    "71": 886,
+    "72": 504,
+    "73": 1846,
+    "74": 1219,
+    "75": 382,
+    "76": 369,
+    "77": 70,
+    "78": 1047,
+    "79": 14,
+    "80": 2,
+    "81": 65,
+    "82": 116,
+    "83": 30,
+    "84": 42,
+    "85": 33,
+    "86": 52,
+    "87": 51,
+    "88": 54,
+    "89": 33,
+    "90": 29,
+    "91": 48,
+    "92": 28,
+    "93": 26,
+    "94": 22,
+    "95": 13,
+    "96": 10,
+    "97": 5,
+    "98": 4
+  },
+  "regressions": {
+    "Jude Bellingham": 88,
+    "Nicolás Otamendi": 83
+  },
+  "largestDrops": [
+    {
+      "id": "tm-145707",
+      "name": "Danilo Luiz da Silva",
+      "before": 93,
+      "after": 83,
+      "delta": -10
+    },
+    {
+      "id": "tm-54781",
+      "name": "Nicolás Otamendi",
+      "before": 92,
+      "after": 83,
+      "delta": -9
+    },
+    {
+      "id": "tm-54935",
+      "name": "Martín Cáceres",
+      "before": 90,
+      "after": 82,
+      "delta": -8
+    },
+    {
+      "id": "tm-28260",
+      "name": "Álvaro Arbeloa",
+      "before": 90,
+      "after": 82,
+      "delta": -8
+    },
+    {
+      "id": "tm-353366",
+      "name": "Benjamin Pavard",
+      "before": 92,
+      "after": 84,
+      "delta": -8
+    },
+    {
+      "id": "tm-82442",
+      "name": "Olivier Giroud",
+      "before": 93,
+      "after": 86,
+      "delta": -7
+    },
+    {
+      "id": "tm-41384",
+      "name": "Marko Arnautovic",
+      "before": 88,
+      "after": 81,
+      "delta": -7
+    },
+    {
+      "id": "tm-86792",
+      "name": "Xherdan Shaqiri",
+      "before": 91,
+      "after": 84,
+      "delta": -7
+    },
+    {
+      "id": "tm-44675",
+      "name": "Bojan Krkic",
+      "before": 87,
+      "after": 80,
+      "delta": -7
+    },
+    {
+      "id": "tm-5807",
+      "name": "Roque Júnior",
+      "before": 90,
+      "after": 83,
+      "delta": -7
+    },
+    {
+      "id": "tm-42460",
+      "name": "Ivan Perišić",
+      "before": 91,
+      "after": 85,
+      "delta": -6
+    },
+    {
+      "id": "tm-49499",
+      "name": "Georginio Wijnaldum",
+      "before": 90,
+      "after": 84,
+      "delta": -6
+    },
+    {
+      "id": "tm-43722",
+      "name": "Mauricio Isla",
+      "before": 88,
+      "after": 82,
+      "delta": -6
+    },
+    {
+      "id": "tm-29401",
+      "name": "Sami Khedira",
+      "before": 93,
+      "after": 87,
+      "delta": -6
+    },
+    {
+      "id": "tm-576024",
+      "name": "Julián Alvarez",
+      "before": 93,
+      "after": 87,
+      "delta": -6
+    },
+    {
+      "id": "keylor-navas",
+      "name": "Keylor Navas",
+      "before": 92,
+      "after": 87,
+      "delta": -5
+    },
+    {
+      "id": "tm-4010",
+      "name": "Dirk Kuyt",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    },
+    {
+      "id": "tm-3291",
+      "name": "Gareth Barry",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    },
+    {
+      "id": "tm-3144",
+      "name": "Robbie Keane",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    },
+    {
+      "id": "tm-4267",
+      "name": "Tim Howard",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    },
+    {
+      "id": "tm-43250",
+      "name": "Jan Vertonghen",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    },
+    {
+      "id": "tm-20506",
+      "name": "Andrés Guardado",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    },
+    {
+      "id": "tm-215",
+      "name": "Roque Santa Cruz",
+      "before": 88,
+      "after": 83,
+      "delta": -5
+    },
+    {
+      "id": "tm-29260",
+      "name": "Giorgio Chiellini",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    },
+    {
+      "id": "tm-74229",
+      "name": "Koke",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    },
+    {
+      "id": "tm-28021",
+      "name": "Samir Handanovič",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    },
+    {
+      "id": "tm-3646",
+      "name": "David James",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    },
+    {
+      "id": "tm-26267",
+      "name": "Fernando Luiz Roza",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    },
+    {
+      "id": "tm-7971",
+      "name": "Salomon Kalou",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    },
+    {
+      "id": "tm-3146",
+      "name": "Shay Given",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    },
+    {
+      "id": "tm-55735",
+      "name": "Henrikh Mkhitaryan",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    },
+    {
+      "id": "tm-8019",
+      "name": "Simão",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    },
+    {
+      "id": "tm-35537",
+      "name": "Felipe Melo",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    },
+    {
+      "id": "tm-65",
+      "name": "Dimitar Berbatov",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    },
+    {
+      "id": "tm-25488",
+      "name": "Antonio Candreva",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    },
+    {
+      "id": "tm-63",
+      "name": "Michael Ballack",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    },
+    {
+      "id": "tm-3476",
+      "name": "Brad Friedel",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    },
+    {
+      "id": "tm-528",
+      "name": "Torsten Frings",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    },
+    {
+      "id": "tm-42205",
+      "name": "Yann Sommer",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    },
+    {
+      "id": "tm-4380",
+      "name": "Robin van Persie",
+      "before": 83,
+      "after": 78,
+      "delta": -5
+    }
+  ],
+  "largestRises": [
+    {
+      "id": "tm-433177",
+      "name": "Bukayo Saka",
+      "before": 74,
+      "after": 88,
+      "delta": 14
+    },
+    {
+      "id": "tm-435338",
+      "name": "Gabriel Magalhães",
+      "before": 75,
+      "after": 88,
+      "delta": 13
+    },
+    {
+      "id": "tm-495666",
+      "name": "William Saliba",
+      "before": 75,
+      "after": 88,
+      "delta": 13
+    },
+    {
+      "id": "tm-357662",
+      "name": "Declan Rice",
+      "before": 76,
+      "after": 87,
+      "delta": 11
+    },
+    {
+      "id": "tm-520624",
+      "name": "Bruno Guimarães Rodrigues Moura",
+      "before": 75,
+      "after": 86,
+      "delta": 11
+    },
+    {
+      "id": "tm-315853",
+      "name": "Alessandro Bastoni",
+      "before": 78,
+      "after": 88,
+      "delta": 10
+    },
+    {
+      "id": "tm-683840",
+      "name": "Pedri",
+      "before": 78,
+      "after": 88,
+      "delta": 10
+    },
+    {
+      "id": "tm-325443",
+      "name": "Viktor Gyökeres",
+      "before": 77,
+      "after": 87,
+      "delta": 10
+    },
+    {
+      "id": "tm-17303",
+      "name": "Didi",
+      "before": 85,
+      "after": 95,
+      "delta": 10
+    },
+    {
+      "id": "tm-357153",
+      "name": "Diogo Costa",
+      "before": 77,
+      "after": 86,
+      "delta": 9
+    },
+    {
+      "id": "tm-687626",
+      "name": "Moisés Caicedo",
+      "before": 77,
+      "after": 86,
+      "delta": 9
+    },
+    {
+      "id": "tm-516716",
+      "name": "Bremer",
+      "before": 77,
+      "after": 86,
+      "delta": 9
+    },
+    {
+      "id": "nilton-santos",
+      "name": "Nílton Santos",
+      "before": 85,
+      "after": 93,
+      "delta": 8
+    },
+    {
+      "id": "socrates",
+      "name": "Sócrates",
+      "before": 83,
+      "after": 91,
+      "delta": 8
+    },
+    {
+      "id": "tm-3406",
+      "name": "Ryan Giggs",
+      "before": 84,
+      "after": 92,
+      "delta": 8
+    },
+    {
+      "id": "tm-206",
+      "name": "Oliver Kahn",
+      "before": 86,
+      "after": 94,
+      "delta": 8
+    },
+    {
+      "id": "tm-411975",
+      "name": "Jules Koundé",
+      "before": 79,
+      "after": 87,
+      "delta": 8
+    },
+    {
+      "id": "tm-198116",
+      "name": "Federico Dimarco",
+      "before": 78,
+      "after": 86,
+      "delta": 8
+    },
+    {
+      "id": "tm-423440",
+      "name": "Martín Zubimendi",
+      "before": 77,
+      "after": 85,
+      "delta": 8
+    },
+    {
+      "id": "tm-445939",
+      "name": "Omar Marmoush",
+      "before": 78,
+      "after": 86,
+      "delta": 8
+    },
+    {
+      "id": "tm-76117",
+      "name": "Gilmar Silva Santos",
+      "before": 85,
+      "after": 93,
+      "delta": 8
+    },
+    {
+      "id": "bergkamp",
+      "name": "Dennis Bergkamp",
+      "before": 84,
+      "after": 91,
+      "delta": 7
+    },
+    {
+      "id": "hugo-sanchez",
+      "name": "Hugo Sánchez",
+      "before": 84,
+      "after": 91,
+      "delta": 7
+    },
+    {
+      "id": "jairzinho",
+      "name": "Jairzinho",
+      "before": 86,
+      "after": 93,
+      "delta": 7
+    },
+    {
+      "id": "chilavert",
+      "name": "José Luis Chilavert",
+      "before": 81,
+      "after": 88,
+      "delta": 7
+    },
+    {
+      "id": "tm-3396",
+      "name": "Roy Keane",
+      "before": 84,
+      "after": 91,
+      "delta": 7
+    },
+    {
+      "id": "tm-196357",
+      "name": "Jonathan Tah",
+      "before": 78,
+      "after": 85,
+      "delta": 7
+    },
+    {
+      "id": "tm-411295",
+      "name": "Raphinha",
+      "before": 82,
+      "after": 89,
+      "delta": 7
+    },
+    {
+      "id": "tm-182906",
+      "name": "Mike Maignan",
+      "before": 80,
+      "after": 87,
+      "delta": 7
+    },
+    {
+      "id": "tm-357164",
+      "name": "Rafael Leão",
+      "before": 79,
+      "after": 86,
+      "delta": 7
+    },
+    {
+      "id": "tm-397033",
+      "name": "Sandro Tonali",
+      "before": 79,
+      "after": 86,
+      "delta": 7
+    },
+    {
+      "id": "tm-475959",
+      "name": "Josko Gvardiol",
+      "before": 80,
+      "after": 87,
+      "delta": 7
+    },
+    {
+      "id": "john-terry",
+      "name": "John Terry",
+      "before": 85,
+      "after": 91,
+      "delta": 6
+    },
+    {
+      "id": "carlos-alberto",
+      "name": "Carlos Alberto Torres",
+      "before": 87,
+      "after": 93,
+      "delta": 6
+    },
+    {
+      "id": "chumpitaz",
+      "name": "Héctor Chumpitaz",
+      "before": 82,
+      "after": 88,
+      "delta": 6
+    },
+    {
+      "id": "cubillas",
+      "name": "Teófilo Cubillas",
+      "before": 83,
+      "after": 89,
+      "delta": 6
+    },
+    {
+      "id": "tm-3332",
+      "name": "Wayne Rooney",
+      "before": 86,
+      "after": 92,
+      "delta": 6
+    },
+    {
+      "id": "tm-91845",
+      "name": "Heung-min Son",
+      "before": 82,
+      "after": 88,
+      "delta": 6
+    },
+    {
+      "id": "tm-3624",
+      "name": "Rui Costa",
+      "before": 85,
+      "after": 91,
+      "delta": 6
+    },
+    {
+      "id": "tm-270541",
+      "name": "Serhou Guirassy",
+      "before": 79,
+      "after": 85,
+      "delta": 6
+    }
+  ],
+  "top100": [
+    {
+      "name": "Cristiano Ronaldo",
+      "rating": 98
+    },
+    {
+      "name": "Diego Maradona",
+      "rating": 98
+    },
+    {
+      "name": "Lionel Messi",
+      "rating": 98
+    },
+    {
+      "name": "Pelé",
+      "rating": 98
+    },
+    {
+      "name": "Alfredo Di Stéfano",
+      "rating": 97
+    },
+    {
+      "name": "Franz Beckenbauer",
+      "rating": 97
+    },
+    {
+      "name": "Johan Cruyff",
+      "rating": 97
+    },
+    {
+      "name": "Ronaldo Nazário",
+      "rating": 97
+    },
+    {
+      "name": "Zinedine Zidane",
+      "rating": 97
+    },
+    {
+      "name": "Andrés Iniesta",
+      "rating": 96
+    },
+    {
+      "name": "Eusébio",
+      "rating": 96
+    },
+    {
+      "name": "Ferenc Puskás",
+      "rating": 96
+    },
+    {
+      "name": "Garrincha",
+      "rating": 96
+    },
+    {
+      "name": "Lev Yashin",
+      "rating": 96
+    },
+    {
+      "name": "Marco van Basten",
+      "rating": 96
+    },
+    {
+      "name": "Michel Platini",
+      "rating": 96
+    },
+    {
+      "name": "Paolo Maldini",
+      "rating": 96
+    },
+    {
+      "name": "Ronaldinho",
+      "rating": 96
+    },
+    {
+      "name": "Xavi Hernández",
+      "rating": 96
+    },
+    {
+      "name": "Bobby Charlton",
+      "rating": 95
+    },
+    {
+      "name": "Cafú",
+      "rating": 95
+    },
+    {
+      "name": "Didi",
+      "rating": 95
+    },
+    {
+      "name": "Franco Baresi",
+      "rating": 95
+    },
+    {
+      "name": "Gerd Müller",
+      "rating": 95
+    },
+    {
+      "name": "Gianluigi Buffon",
+      "rating": 95
+    },
+    {
+      "name": "Iker Casillas",
+      "rating": 95
+    },
+    {
+      "name": "Lothar Matthäus",
+      "rating": 95
+    },
+    {
+      "name": "Luka Modrić",
+      "rating": 95
+    },
+    {
+      "name": "Manuel Neuer",
+      "rating": 95
+    },
+    {
+      "name": "Roberto Carlos",
+      "rating": 95
+    },
+    {
+      "name": "Thierry Henry",
+      "rating": 95
+    },
+    {
+      "name": "Zico",
+      "rating": 95
+    },
+    {
+      "name": "Alessandro Nesta",
+      "rating": 94
+    },
+    {
+      "name": "Andrea Pirlo",
+      "rating": 94
+    },
+    {
+      "name": "Bobby Moore",
+      "rating": 94
+    },
+    {
+      "name": "Fabio Cannavaro",
+      "rating": 94
+    },
+    {
+      "name": "George Best",
+      "rating": 94
+    },
+    {
+      "name": "Gordon Banks",
+      "rating": 94
+    },
+    {
+      "name": "José Manuel Moreno",
+      "rating": 94
+    },
+    {
+      "name": "José Nasazzi",
+      "rating": 94
+    },
+    {
+      "name": "Josef Bican",
+      "rating": 94
+    },
+    {
+      "name": "Kaká",
+      "rating": 94
+    },
+    {
+      "name": "Karim Benzema",
+      "rating": 94
+    },
+    {
+      "name": "Luís Figo",
+      "rating": 94
+    },
+    {
+      "name": "Obdulio Varela",
+      "rating": 94
+    },
+    {
+      "name": "Oliver Kahn",
+      "rating": 94
+    },
+    {
+      "name": "Peter Schmeichel",
+      "rating": 94
+    },
+    {
+      "name": "Philipp Lahm",
+      "rating": 94
+    },
+    {
+      "name": "Rivaldo",
+      "rating": 94
+    },
+    {
+      "name": "Rivellino",
+      "rating": 94
+    },
+    {
+      "name": "Romário",
+      "rating": 94
+    },
+    {
+      "name": "Ruud Gullit",
+      "rating": 94
+    },
+    {
+      "name": "Sergio Busquets",
+      "rating": 94
+    },
+    {
+      "name": "Sergio Ramos",
+      "rating": 94
+    },
+    {
+      "name": "Adolfo Pedernera",
+      "rating": 93
+    },
+    {
+      "name": "Alessandro Del Piero",
+      "rating": 93
+    },
+    {
+      "name": "Andriy Shevchenko",
+      "rating": 93
+    },
+    {
+      "name": "Carles Puyol",
+      "rating": 93
+    },
+    {
+      "name": "Carlos Alberto Torres",
+      "rating": 93
+    },
+    {
+      "name": "Denis Law",
+      "rating": 93
+    },
+    {
+      "name": "Dino Zoff",
+      "rating": 93
+    },
+    {
+      "name": "Edwin van der Sar",
+      "rating": 93
+    },
+    {
+      "name": "Elías Figueroa",
+      "rating": 93
+    },
+    {
+      "name": "Francesco Totti",
+      "rating": 93
+    },
+    {
+      "name": "Frank Rijkaard",
+      "rating": 93
+    },
+    {
+      "name": "Gilmar Silva Santos",
+      "rating": 93
+    },
+    {
+      "name": "Héctor Scarone",
+      "rating": 93
+    },
+    {
+      "name": "Hristo Stoichkov",
+      "rating": 93
+    },
+    {
+      "name": "Jairzinho",
+      "rating": 93
+    },
+    {
+      "name": "Kenny Dalglish",
+      "rating": 93
+    },
+    {
+      "name": "Luis Suárez",
+      "rating": 93
+    },
+    {
+      "name": "Neymar",
+      "rating": 93
+    },
+    {
+      "name": "Nílton Santos",
+      "rating": 93
+    },
+    {
+      "name": "Patrick Vieira",
+      "rating": 93
+    },
+    {
+      "name": "Robert Lewandowski",
+      "rating": 93
+    },
+    {
+      "name": "Samuel Eto’o",
+      "rating": 93
+    },
+    {
+      "name": "Sándor Kocsis",
+      "rating": 93
+    },
+    {
+      "name": "Sepp Maier",
+      "rating": 93
+    },
+    {
+      "name": "Stanley Matthews",
+      "rating": 93
+    },
+    {
+      "name": "Toni Kroos",
+      "rating": 93
+    },
+    {
+      "name": "Alberto Spencer",
+      "rating": 92
+    },
+    {
+      "name": "Amadeo Carrizo",
+      "rating": 92
+    },
+    {
+      "name": "Arjen Robben",
+      "rating": 92
+    },
+    {
+      "name": "Dani Alves",
+      "rating": 92
+    },
+    {
+      "name": "Daniel Passarella",
+      "rating": 92
+    },
+    {
+      "name": "Enzo Francescoli",
+      "rating": 92
+    },
+    {
+      "name": "Gaetano Scirea",
+      "rating": 92
+    },
+    {
+      "name": "George Weah",
+      "rating": 92
+    },
+    {
+      "name": "Kevin De Bruyne",
+      "rating": 92
+    },
+    {
+      "name": "Kylian Mbappé",
+      "rating": 92
+    },
+    {
+      "name": "Marcel Desailly",
+      "rating": 92
+    },
+    {
+      "name": "Oleg Blokhin",
+      "rating": 92
+    },
+    {
+      "name": "Omar Sívori",
+      "rating": 92
+    },
+    {
+      "name": "Paolo Rossi",
+      "rating": 92
+    },
+    {
+      "name": "Pavel Nedved",
+      "rating": 92
+    },
+    {
+      "name": "Rafa Márquez",
+      "rating": 92
+    },
+    {
+      "name": "Rafael Márquez",
+      "rating": 92
+    },
+    {
+      "name": "Raúl González",
+      "rating": 92
+    },
+    {
+      "name": "Raymond Kopa",
+      "rating": 92
+    },
+    {
+      "name": "Ricardo Bochini",
+      "rating": 92
+    }
+  ],
+  "method": "Activos: nivel general reciente; retirados: pico/carrera. Títulos colectivos secundarios y anclajes editoriales para figuras conocidas."
+}

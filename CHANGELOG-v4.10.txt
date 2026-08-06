@@ -1,0 +1,13 @@
+GLORIA ETERNA v4.10.0 — VALORACIÓN GENERAL REVISADA
+Fecha: 2026-08-06
+
+- Se recalcularon las medias de los 7.000 jugadores.
+- 6.449 valoraciones cambiaron y 551 anclajes/base permanecieron estables.
+- Los títulos colectivos dejaron de otorgar saltos desproporcionados.
+- Los activos se valoran por nivel general reciente; los retirados por pico y jerarquía histórica.
+- Jude Bellingham sube de 82 a 88.
+- Nicolás Otamendi baja de 92 a 83.
+- Se revisaron figuras actuales infravaloradas, entre ellas Saka, Palmer, Raphinha, Wirtz, Musiala, Pedri, Yamal y Kvaratskhelia.
+- Se corrigieron campeones sobrevalorados por palmarés colectivo, entre ellos Danilo, Pavard, Giroud, Arbeloa y Martín Cáceres.
+- Duplicados claros se sincronizan para mantener una sola media coherente.
+- Se añadieron pruebas de regresión y una base fija para que futuras regeneraciones no reviertan los cambios.
