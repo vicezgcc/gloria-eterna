@@ -6,13 +6,14 @@ cd /d "%~dp0"
 echo.
 echo ==========================================
 echo   PUBLICAR GLORIA ETERNA EN GITHUB
-ECHO ==========================================
+echo          VERSION CORREGIDA
+echo ==========================================
 echo.
 
 where git >nul 2>nul
 if errorlevel 1 (
   echo ERROR: Git no esta instalado o no esta en PATH.
-  echo Descargalo desde https://git-scm.com/download/win
+  echo Descarguelo desde https://git-scm.com/download/win
   pause
   exit /b 1
 )
@@ -31,6 +32,7 @@ if not exist ".git" (
 )
 
 git branch -M main
+if errorlevel 1 goto :error
 
 git remote get-url origin >nul 2>nul
 if errorlevel 1 (
@@ -40,40 +42,41 @@ if errorlevel 1 (
 )
 if errorlevel 1 goto :error
 
-REM Descarga el historial existente para evitar rechazos al actualizar.
+REM Si el repositorio remoto ya tiene una rama main, conservar su historial.
 git fetch origin main >nul 2>nul
 if not errorlevel 1 (
   git reset --soft origin/main
+  if errorlevel 1 goto :error
 )
 
 git add -A
 if errorlevel 1 goto :error
 
+REM Crear un commit solamente cuando haya cambios preparados.
 git diff --cached --quiet
-if not errorlevel 1 (
-  echo No hay cambios nuevos para publicar.
-  goto :open
-)
-
-git commit -m "Actualizar Gloria Eterna v4.10 valoraciones"
 if errorlevel 1 (
-  echo.
-  echo Git necesita nombre y correo para crear el commit.
-  set /p GIT_NAME=Escriba su nombre para Git: 
-  set /p GIT_EMAIL=Escriba su correo para Git: 
-  git config user.name "!GIT_NAME!"
-  git config user.email "!GIT_EMAIL!"
-  git commit -m "Actualizar Gloria Eterna v4.10 valoraciones"
-  if errorlevel 1 goto :error
+  git commit -m "Publicar Gloria Eterna v4.10"
+  if errorlevel 1 (
+    echo.
+    echo Git necesita nombre y correo para crear el commit.
+    set /p GIT_NAME=Escriba su nombre para Git: 
+    set /p GIT_EMAIL=Escriba su correo para Git: 
+    git config user.name "!GIT_NAME!"
+    git config user.email "!GIT_EMAIL!"
+    git commit -m "Publicar Gloria Eterna v4.10"
+    if errorlevel 1 goto :error
+  )
+) else (
+  echo No hay cambios locales nuevos; se enviara el commit existente.
 )
 
+REM IMPORTANTE: siempre intentar el push, aunque no haya cambios locales.
 git push -u origin main
 if errorlevel 1 goto :error
 
-:open
 echo.
 echo PUBLICACION ENVIADA CORRECTAMENTE.
-echo Revise la pestana Actions de GitHub y espere el check verde.
+echo Actualice las pestanas Code y Actions en GitHub.
 echo.
 pause
 exit /b 0
@@ -81,7 +84,7 @@ exit /b 0
 :error
 echo.
 echo ERROR: No se pudo completar la publicacion.
-echo Copie o tome una captura de este mensaje.
+echo Tome una captura de las ultimas lineas de esta ventana.
 echo.
 pause
 exit /b 1
