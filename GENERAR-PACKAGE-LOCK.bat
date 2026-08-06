@@ -33,7 +33,7 @@ if errorlevel 1 (
   exit /b 1
 )
 
-node -e "const p=require('./package.json');const l=require('./package-lock.json');if(p.name!==l.name){console.error('El lock no corresponde al proyecto');process.exit(1)};console.log('package-lock.json valido para '+p.name+' v'+p.version)"
+node -e "const p=require('./package.json');const l=require('./package-lock.json');const r=l.packages&&l.packages['']?l.packages['']:l;const n=r.name||l.name;const v=r.version||l.version;const ok=n===p.name&&v===p.version;if(ok){console.log('package-lock.json valido para '+p.name+' v'+p.version)}else{console.error('Lock incompatible. Proyecto: '+p.name+' v'+p.version+' / Lock: '+String(n)+' v'+String(v));process.exit(1)}"
 if errorlevel 1 (
   echo ERROR: el package-lock generado no paso la comprobacion.
   pause

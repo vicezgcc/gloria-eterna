@@ -50,3 +50,7 @@ Los informes generados por las validaciones se escriben en `reports/` y no se su
 ## Instalación reproducible
 
 `PUBLICAR-GITHUB.bat` genera y verifica `package-lock.json` antes de crear el commit. El workflow de GitHub Actions exige ese archivo, activa la caché de npm y usa `npm ci` para instalar exactamente las versiones bloqueadas. También puede generarse por separado con `GENERAR-PACKAGE-LOCK.bat`.
+
+## Hotfix del publicador v4.10.2
+
+Se corrigió la validación de `package-lock.json` en Windows. La versión anterior usaba el operador JavaScript `!==` dentro de un archivo BAT con expansión retardada, y CMD podía eliminar el signo `!` e invertir la comprobación. El publicador ahora valida nombre y versión sin depender de ese carácter.
