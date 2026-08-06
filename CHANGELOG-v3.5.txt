@@ -1,0 +1,8 @@
+GLORIA ETERNA v3.5
+
+- Corregida la condición "Campeón continental de selecciones".
+- La verificación ahora usa el torneo continental correspondiente a la región del jugador:
+  Sudamérica -> Copa América; Europa -> Eurocopa; África -> Copa Africana.
+- Cristian Romero queda registrado como campeón de Copa América.
+- Se añadieron/actualizaron los campeones argentinos de Copa América 2021 y 2024 presentes en la base.
+- Nueva prueba de regresión para Cristian Romero como DFC argentino campeón continental.

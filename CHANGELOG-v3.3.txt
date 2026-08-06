@@ -1,0 +1,28 @@
+GLORIA ETERNA v3.3 — CINCO MINUTOS, VALORACIONES Y PLANTELES ACTUALES
+
+CAMBIOS DE JUEGO
+- Duración de la partida: 05:00.
+- Los 7.000 registros incluidos participan en la búsqueda y en las condiciones que tengan datos verificados.
+- Cada jugador tiene una valoración de 1 a 99.
+- La valoración aparece en el campo, el banco, el promedio de plantilla y la pantalla final.
+- Las valoraciones no se utilizan como condición: son informativas.
+
+CORRECCIONES DE VALIDACIÓN
+- Alessandro Del Piero: italiano, SD/DC/MCO y campeón del mundo.
+- Paolo Rossi: se eliminó el homónimo incorrecto; italiano, DC/SD y campeón del mundo.
+- Leandro Paredes: MCD/MC/MCO y trayectoria en Europa y Sudamérica.
+- Rodrigo De Paul: MC/MCD/MCO/MD y trayectoria en Europa y Sudamérica.
+- Ander Herrera: MC/MCD/MCO y trayectoria en Europa y Sudamérica.
+- Désiré Doué: francés, ED/EI/MCO/MC y con paso por Ligue 1.
+
+PLANTELES ACTUALES
+- INICIAR.bat ejecuta una sincronización gratuita antes de abrir el juego.
+- La sincronización usa el archivo semanal players.csv.gz de transfermarkt-datasets.
+- Se agregan o actualizan los jugadores actuales de los 120 clubes seleccionables.
+- Se actualizan club actual, posición, selección, internacionalidades y valoración.
+- La caché dura siete días. Si la descarga falla, el juego inicia con la base incluida.
+
+VALIDACIÓN
+- 7.000 IDs únicos.
+- 7.000 valoraciones válidas.
+- Pruebas de regresión para los seis casos informados.

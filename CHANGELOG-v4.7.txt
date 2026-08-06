@@ -1,0 +1,14 @@
+GLORIA ETERNA v4.7.0
+
+- Pantalla final de campeón con panel izquierdo del equipo y once titular.
+- Interfaz del draft, torneo y resultado más compacta.
+- Cronómetro visible durante los partidos.
+- Simulación con menor xG y marcadores más realistas.
+- Probabilidad de victoria equilibrada cercana al 40% en cruces iguales.
+- 30 perfiles irrelevantes o ambiguos sustituidos por 30 futbolistas históricos probables.
+- 7.000 jugadores totales; valoraciones 71–98.
+- 277 jugadores con más de una posición, conservando el ajuste MCO/MC y MCD/MC de v4.6.
+- Más condiciones de clubes y nacionalidad + liga.
+- Rotación de las últimas 40 condiciones entre partidas.
+- Regla fija: 1 dorada, 3 plateadas; la dorada fallada no reaparece.
+- Escudo de Liverpool corregido y caché renovada.

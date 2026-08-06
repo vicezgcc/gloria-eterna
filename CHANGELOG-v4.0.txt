@@ -1,0 +1,10 @@
+GLORIA ETERNA v4.0 — VALIDACIÓN RÁPIDA DE VERACIDAD
+
+- Auditoría automática de los 7.000 registros contra extractos estructurados derivados de Transfermarkt y Fjelstul World Cup.
+- Eliminados tres enlaces de identidad incorrectos: Carlos Alberto Torres, Hugo Sánchez y Paolo Rossi.
+- 1.933 afirmaciones de verificación pasaron a un criterio conservador para evitar falsos rechazos.
+- Un hecho positivo registrado sigue siendo aceptable; la ausencia de un dato incompleto ya no se interpreta automáticamente como falso.
+- Si una combinación no puede comprobarse, no se pierde vida y la condición cambia.
+- Posiciones estructuralmente válidas para los 7.000 jugadores; se documenta que las secundarias históricas aún no tienen cobertura total.
+- Se mantienen las partidas de cinco minutos, rarezas Oro/Plata y valoraciones.
+- Incluidos RAPID-VALIDATION-REPORT.md y RAPID-VALIDATION-REPORT.json.

@@ -1,0 +1,23 @@
+GLORIA ETERNA v3.4 — ORO, PLATA Y MODO HÍBRIDO
+
+RAREZAS
+- Oro: 1 a 5 respuestas disponibles.
+- Plata: 6 a 10 respuestas disponibles.
+- Común: 11 o más respuestas disponibles.
+- Un fallo en oro o plata no elimina vida y cambia la condición automáticamente.
+- Un acierto oro garantiza una valoración mínima de 95.
+- Un acierto plata garantiza una valoración mínima de 90.
+- Si la valoración base es superior al premio, se conserva la mayor.
+
+POSICIONES
+- Modo normal: exige posición exacta registrada.
+- Modo híbrido: familias tácticas simétricas y visibles en pantalla.
+- Auditoría automática de las 7.000 fichas para detectar posiciones inválidas o repetidas.
+- Archivo de overrides manuales protegido frente a sincronizaciones.
+- João Cancelo corregido como LD / LI / MD.
+- Se mantienen las regresiones de Del Piero, Paolo Rossi, Paredes, De Paul, Ander Herrera y Désiré Doué.
+
+VALIDACIÓN
+- `npm run validate` ejecuta validación general y auditoría de posiciones.
+- `INICIAR.bat` valida antes de abrir el juego.
+- Las valoraciones de 1 a 99 permanecen activas en campo, banco y promedio de plantilla.

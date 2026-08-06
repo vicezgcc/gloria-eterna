@@ -1,0 +1,8 @@
+GLORIA ETERNA v2.2
+
+CAMBIOS
+- Condiciones abreviadas y reescritas sin gerundios.
+- Ejemplo: "Colombiano con paso por la Primera División argentina".
+- Las condiciones por país usan gentilicios masculinos correctos.
+- Goleador y MVP muestran el torneo específico con redacción breve.
+- Se mantiene "Jugador no encontrado" sin pérdida de vida ni intento.

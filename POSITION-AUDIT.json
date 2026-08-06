@@ -1,0 +1,26 @@
+{
+  "auditedAt": "2026-08-06T02:54:44.191Z",
+  "players": 7000,
+  "structurallyValid": true,
+  "reviewedProfiles": 254,
+  "multiPositionProfiles": 281,
+  "singlePositionProfiles": 6719,
+  "countsByPosition": {
+    "POR": 524,
+    "LD": 484,
+    "DFC": 1226,
+    "LI": 477,
+    "MCD": 723,
+    "MC": 954,
+    "MCO": 595,
+    "MD": 113,
+    "MI": 116,
+    "ED": 386,
+    "EI": 353,
+    "SD": 110,
+    "DC": 1266
+  },
+  "manualOverrides": 6,
+  "note": "La auditoría comprueba estructura, consistencia y overrides. No sustituye una revisión biográfica manual de cada futbolista.",
+  "errors": []
+}

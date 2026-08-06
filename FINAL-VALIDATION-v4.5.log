@@ -1,0 +1,76 @@
+GLORIA ETERNA v4.5.0 — VALIDACIÓN FINAL
+
+===== ge-source.log =====
+Política de fuentes aplicada a 7000 jugadores.
+
+===== ge-data.log =====
+Base válida: 7000 jugadores, 7000 IDs únicos.
+Curados manualmente: 157.
+Avanzados desde datos estructurados: 6843.
+Con ID de Transfermarkt: 6957.
+Advertencias de alias: 162.
+Regresiones verificadas: Alessandro Del Piero · Paolo Rossi · Leandro Paredes · Rodrigo De Paul · Ander Herrera · Désiré Doué · João Cancelo · Cristian Romero.
+
+===== ge-pos.log =====
+Posiciones válidas: 7000 jugadores; 76 con más de una posición.
+Overrides manuales aplicados: 6.
+
+===== ge-rating.log =====
+Valoraciones válidas: 7000 · rango 71-98 · media 76.94
+- 1600 jugadores con 82+; 120 con 90+ (1.71%)
+- firma inalterada: ad1152a42254a2a2edba660167902a01c8cc6210fdde96c29819d6e593ebcbe7
+- jerarquías conocidas y fuentes de carrera comprobadas
+
+===== ge-conditions.log =====
+Validación funcional de condiciones aprobada:
+- 14 tipos de plaza probados en modo normal e híbrido
+- 10 formaciones con 1 dorada y 3 plateadas posibles
+- 108 condiciones generadas y 7879 respuestas comprobadas
+- ninguna respuesta usada, inexistente, duplicada o no verificada fue aceptada
+
+===== ge-gold.log =====
+Regla dorada válida:
+- la partida reserva una única plaza dorada
+- la partida reserva tres plazas plateadas
+- se registra la pérdida definitiva de la dorada
+- la interfaz aplica el bloqueo de reaparición dorada
+- la dorada perdida no reaparece al volver a la plaza
+- la interfaz reemplaza el fallo protegido con la rareza correcta
+- el fallo dorado cambia la plaza a común
+- el primer fallo consume la oportunidad dorada
+- un jugador inexistente no consume la dorada
+- un nombre ambiguo no consume la dorada
+- un jugador repetido no consume la dorada
+
+===== ge-logos.log =====
+Auditoría de imágenes válida:
+- 120 clubes con identificador y título de imagen
+- 32 rivales enlazados al mismo título canónico de su club
+- cambio de rival reinicia la imagen y la caché correctamente
+- Vélez, Corinthians y César Vallejo usan correcciones explícitas
+- P154, REST Summary y pageimages quedan como respaldos con iniciales locales
+
+===== ge-functional.log =====
+Pruebas funcionales aprobadas: 393 comprobaciones.
+Posiciones: 7116; condiciones: 7; respuestas: 2818.
+Formaciones: 10/10; draft completo: sí.
+Probabilidades: 108 casos; observada 64.2% / mostrada 63.4%.
+┌─────────┬────────┬─────────────┬─────────┐
+│ (index) │ target │ rivalRating │ winRate │
+├─────────┼────────┼─────────────┼─────────┤
+│ 0       │ 92     │ 84          │ 62.8    │
+│ 1       │ 86     │ 86          │ 37.2    │
+│ 2       │ 78     │ 90          │ 10.4    │
+└─────────┴────────┴─────────────┴─────────┘
+
+===== ge-accessible.log =====
+Condiciones accesibles aprobadas:
+- comunes directas: 100%
+- plateadas directas: 79%
+- doradas: retos directos o especiales, sin combinaciones dobles
+- drafts completos y sin condiciones repetidas: 30/30
+
+===== ge-typecheck.log =====
+TypeScript source compile: APROBADO
+
+RESULTADO FINAL: APROBADO

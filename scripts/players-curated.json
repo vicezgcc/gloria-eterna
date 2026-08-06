@@ -1,0 +1,6656 @@
+[
+  {
+    "id": "buffon",
+    "name": "Gianluigi Buffon",
+    "aliases": [
+      "Buffon",
+      "Gigi Buffon"
+    ],
+    "nationality": "Italia",
+    "region": "Europa",
+    "positions": [
+      "POR"
+    ],
+    "clubs": [
+      "Parma",
+      "Juventus",
+      "PSG"
+    ],
+    "leagues": [
+      "Serie A",
+      "Ligue 1"
+    ],
+    "honours": [
+      "world_cup"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Italia",
+      "Francia"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "casillas",
+    "name": "Iker Casillas",
+    "aliases": [
+      "Casillas",
+      "San Iker"
+    ],
+    "nationality": "España",
+    "region": "Europa",
+    "positions": [
+      "POR"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Porto"
+    ],
+    "leagues": [
+      "LaLiga",
+      "Primeira Liga"
+    ],
+    "honours": [
+      "world_cup",
+      "euro",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "España",
+      "Portugal"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "neuer",
+    "name": "Manuel Neuer",
+    "aliases": [
+      "Neuer"
+    ],
+    "nationality": "Alemania",
+    "region": "Europa",
+    "positions": [
+      "POR"
+    ],
+    "clubs": [
+      "Schalke 04",
+      "Bayern Múnich"
+    ],
+    "leagues": [
+      "Bundesliga"
+    ],
+    "honours": [
+      "world_cup",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "emiliano-martinez",
+    "name": "Emiliano Martínez",
+    "aliases": [
+      "Dibu",
+      "Dibu Martínez",
+      "Emiliano Martinez",
+      "Martínez"
+    ],
+    "nationality": "Argentina",
+    "region": "Sudamérica",
+    "positions": [
+      "POR"
+    ],
+    "clubs": [
+      "Arsenal",
+      "Aston Villa",
+      "Independiente"
+    ],
+    "leagues": [
+      "Premier League",
+      "Liga Profesional"
+    ],
+    "honours": [
+      "world_cup",
+      "copa_america"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "alisson",
+    "name": "Alisson Becker",
+    "aliases": [
+      "Alisson",
+      "Alisson Becker",
+      "Becker"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "POR"
+    ],
+    "clubs": [
+      "Internacional",
+      "Roma",
+      "Liverpool"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "Serie A",
+      "Premier League"
+    ],
+    "honours": [
+      "champions",
+      "copa_america"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "courtois",
+    "name": "Thibaut Courtois",
+    "aliases": [
+      "Courtois"
+    ],
+    "nationality": "Bélgica",
+    "region": "Europa",
+    "positions": [
+      "POR"
+    ],
+    "clubs": [
+      "Genk",
+      "Atlético de Madrid",
+      "Chelsea",
+      "Real Madrid"
+    ],
+    "leagues": [
+      "Pro League",
+      "LaLiga",
+      "Premier League"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Inglaterra",
+      "España"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "cech",
+    "name": "Petr Čech",
+    "aliases": [
+      "Petr Cech",
+      "Cech"
+    ],
+    "nationality": "República Checa",
+    "region": "Europa",
+    "positions": [
+      "POR"
+    ],
+    "clubs": [
+      "Sparta Praga",
+      "Rennes",
+      "Chelsea",
+      "Arsenal"
+    ],
+    "leagues": [
+      "Liga Checa",
+      "Ligue 1",
+      "Premier League"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "van-der-sar",
+    "name": "Edwin van der Sar",
+    "aliases": [
+      "Van der Sar",
+      "Edwin Van Der Sar",
+      "Sar"
+    ],
+    "nationality": "Países Bajos",
+    "region": "Europa",
+    "positions": [
+      "POR"
+    ],
+    "clubs": [
+      "Ajax",
+      "Juventus",
+      "Fulham",
+      "Manchester United"
+    ],
+    "leagues": [
+      "Eredivisie",
+      "Serie A",
+      "Premier League"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Países Bajos",
+      "Inglaterra"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "taffarel",
+    "name": "Cláudio Taffarel",
+    "aliases": [
+      "Taffarel",
+      "Claudio Taffarel"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "POR"
+    ],
+    "clubs": [
+      "Internacional",
+      "Parma",
+      "Galatasaray"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "Serie A",
+      "Süper Lig"
+    ],
+    "honours": [
+      "world_cup",
+      "copa_america"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "chilavert",
+    "name": "José Luis Chilavert",
+    "aliases": [
+      "Chilavert",
+      "Jose Luis Chilavert"
+    ],
+    "nationality": "Paraguay",
+    "region": "Sudamérica",
+    "positions": [
+      "POR"
+    ],
+    "clubs": [
+      "Vélez Sarsfield",
+      "Strasbourg",
+      "Peñarol"
+    ],
+    "leagues": [
+      "Liga Profesional",
+      "Ligue 1",
+      "Primera División Uruguay"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "keylor-navas",
+    "name": "Keylor Navas",
+    "aliases": [
+      "Keylor",
+      "Navas"
+    ],
+    "nationality": "Costa Rica",
+    "region": "Norteamérica",
+    "positions": [
+      "POR"
+    ],
+    "clubs": [
+      "Saprissa",
+      "Levante",
+      "Real Madrid",
+      "PSG"
+    ],
+    "leagues": [
+      "Liga Costa Rica",
+      "LaLiga",
+      "Ligue 1"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": false,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Costa Rica",
+      "España",
+      "Francia"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "lloris",
+    "name": "Hugo Lloris",
+    "aliases": [
+      "Lloris"
+    ],
+    "nationality": "Francia",
+    "region": "Europa",
+    "positions": [
+      "POR"
+    ],
+    "clubs": [
+      "Lyon",
+      "Tottenham",
+      "LAFC"
+    ],
+    "leagues": [
+      "Ligue 1",
+      "Premier League",
+      "MLS"
+    ],
+    "honours": [
+      "world_cup"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "peter-schmeichel",
+    "name": "Peter Schmeichel",
+    "aliases": [
+      "Schmeichel",
+      "Peter Schmeichel"
+    ],
+    "nationality": "Dinamarca",
+    "region": "Europa",
+    "positions": [
+      "POR"
+    ],
+    "clubs": [
+      "Brøndby",
+      "Manchester United",
+      "Sporting CP"
+    ],
+    "leagues": [
+      "Superliga Danesa",
+      "Premier League",
+      "Primeira Liga"
+    ],
+    "honours": [
+      "euro",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Dinamarca",
+      "Inglaterra",
+      "Portugal"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "gallese",
+    "name": "Pedro Gallese",
+    "aliases": [
+      "Gallese",
+      "Pedro Gallese"
+    ],
+    "nationality": "Perú",
+    "region": "Sudamérica",
+    "positions": [
+      "POR"
+    ],
+    "clubs": [
+      "Universidad San Martín",
+      "Veracruz",
+      "Alianza Lima",
+      "Orlando City"
+    ],
+    "leagues": [
+      "Liga 1",
+      "Liga MX",
+      "MLS"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "cafu",
+    "name": "Cafú",
+    "aliases": [
+      "Cafu",
+      "Marcos Cafu"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "LD",
+      "MD"
+    ],
+    "clubs": [
+      "São Paulo",
+      "Roma",
+      "Milan"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "Serie A"
+    ],
+    "honours": [
+      "world_cup",
+      "copa_america",
+      "champions",
+      "libertadores"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Brasil",
+      "Italia"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "dani-alves",
+    "name": "Dani Alves",
+    "aliases": [
+      "Daniel Alves",
+      "Dani Alves",
+      "Alves"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "LD",
+      "MD"
+    ],
+    "clubs": [
+      "Bahia",
+      "Sevilla",
+      "Barcelona",
+      "Juventus",
+      "PSG",
+      "São Paulo"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "LaLiga",
+      "Serie A",
+      "Ligue 1"
+    ],
+    "honours": [
+      "champions",
+      "copa_america"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": false,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "España",
+      "Italia",
+      "Francia"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [
+      "Copa América"
+    ],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "lahm",
+    "name": "Philipp Lahm",
+    "aliases": [
+      "Lahm",
+      "Philipp Lahm"
+    ],
+    "nationality": "Alemania",
+    "region": "Europa",
+    "positions": [
+      "LD",
+      "LI",
+      "MCD"
+    ],
+    "clubs": [
+      "Stuttgart",
+      "Bayern Múnich"
+    ],
+    "leagues": [
+      "Bundesliga"
+    ],
+    "honours": [
+      "world_cup",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "zanetti",
+    "name": "Javier Zanetti",
+    "aliases": [
+      "Zanetti",
+      "Pupi Zanetti"
+    ],
+    "nationality": "Argentina",
+    "region": "Sudamérica",
+    "positions": [
+      "LD",
+      "LI",
+      "MCD",
+      "MC"
+    ],
+    "clubs": [
+      "Banfield",
+      "Inter"
+    ],
+    "leagues": [
+      "Liga Profesional",
+      "Serie A"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "carvajal",
+    "name": "Dani Carvajal",
+    "aliases": [
+      "Carvajal",
+      "Dani Carvajal"
+    ],
+    "nationality": "España",
+    "region": "Europa",
+    "positions": [
+      "LD"
+    ],
+    "clubs": [
+      "Bayer Leverkusen",
+      "Real Madrid"
+    ],
+    "leagues": [
+      "Bundesliga",
+      "LaLiga"
+    ],
+    "honours": [
+      "champions",
+      "euro"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "walker",
+    "name": "Kyle Walker",
+    "aliases": [
+      "Walker",
+      "Kyle Walker"
+    ],
+    "nationality": "Inglaterra",
+    "region": "Europa",
+    "positions": [
+      "LD",
+      "DFC"
+    ],
+    "clubs": [
+      "Sheffield United",
+      "Tottenham",
+      "Manchester City"
+    ],
+    "leagues": [
+      "Premier League"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "maicon",
+    "name": "Maicon",
+    "aliases": [
+      "Maicon Douglas",
+      "Maicon"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "LD",
+      "MD"
+    ],
+    "clubs": [
+      "Cruzeiro",
+      "Monaco",
+      "Inter",
+      "Manchester City",
+      "Roma"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "Ligue 1",
+      "Serie A",
+      "Premier League"
+    ],
+    "honours": [
+      "champions",
+      "copa_america"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Brasil",
+      "Italia"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "thuram",
+    "name": "Lilian Thuram",
+    "aliases": [
+      "Thuram",
+      "Lilian Thuram"
+    ],
+    "nationality": "Francia",
+    "region": "Europa",
+    "positions": [
+      "LD",
+      "DFC"
+    ],
+    "clubs": [
+      "Monaco",
+      "Parma",
+      "Juventus",
+      "Barcelona"
+    ],
+    "leagues": [
+      "Ligue 1",
+      "Serie A",
+      "LaLiga"
+    ],
+    "honours": [
+      "world_cup",
+      "euro"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "zambrotta",
+    "name": "Gianluca Zambrotta",
+    "aliases": [
+      "Zambrotta"
+    ],
+    "nationality": "Italia",
+    "region": "Europa",
+    "positions": [
+      "LD",
+      "LI",
+      "MD",
+      "MI"
+    ],
+    "clubs": [
+      "Bari",
+      "Juventus",
+      "Barcelona",
+      "Milan"
+    ],
+    "leagues": [
+      "Serie A",
+      "LaLiga"
+    ],
+    "honours": [
+      "world_cup"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Italia",
+      "España"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "carlos-alberto",
+    "name": "Carlos Alberto Torres",
+    "aliases": [
+      "Carlos Alberto",
+      "Capita",
+      "Torres"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "LD",
+      "DFC"
+    ],
+    "clubs": [
+      "Fluminense",
+      "Santos",
+      "Flamengo",
+      "New York Cosmos"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "NASL"
+    ],
+    "honours": [
+      "world_cup"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 1,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "advincula",
+    "name": "Luis Advíncula",
+    "aliases": [
+      "Advincula",
+      "Luis Advincula"
+    ],
+    "nationality": "Perú",
+    "region": "Sudamérica",
+    "positions": [
+      "LD",
+      "MD"
+    ],
+    "clubs": [
+      "Sporting Cristal",
+      "Newell’s Old Boys",
+      "Rayo Vallecano",
+      "Boca Juniors"
+    ],
+    "leagues": [
+      "Liga 1",
+      "Liga Profesional",
+      "LaLiga"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "roberto-carlos",
+    "name": "Roberto Carlos",
+    "aliases": [
+      "Roberto Carlos",
+      "Carlos"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "LI",
+      "MI"
+    ],
+    "clubs": [
+      "Palmeiras",
+      "Inter",
+      "Real Madrid",
+      "Fenerbahçe"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "Serie A",
+      "LaLiga",
+      "Süper Lig"
+    ],
+    "honours": [
+      "world_cup",
+      "copa_america",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "marcelo",
+    "name": "Marcelo",
+    "aliases": [
+      "Marcelo Vieira",
+      "Marcelo"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "LI",
+      "MI"
+    ],
+    "clubs": [
+      "Fluminense",
+      "Real Madrid",
+      "Olympiacos"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "LaLiga",
+      "Superliga Grecia"
+    ],
+    "honours": [
+      "champions",
+      "libertadores"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "ashley-cole",
+    "name": "Ashley Cole",
+    "aliases": [
+      "Ashley Cole",
+      "Cole"
+    ],
+    "nationality": "Inglaterra",
+    "region": "Europa",
+    "positions": [
+      "LI"
+    ],
+    "clubs": [
+      "Arsenal",
+      "Chelsea",
+      "Roma",
+      "LA Galaxy"
+    ],
+    "leagues": [
+      "Premier League",
+      "Serie A",
+      "MLS"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "jordi-alba",
+    "name": "Jordi Alba",
+    "aliases": [
+      "Jordi Alba",
+      "Alba"
+    ],
+    "nationality": "España",
+    "region": "Europa",
+    "positions": [
+      "LI",
+      "MI"
+    ],
+    "clubs": [
+      "Valencia",
+      "Barcelona",
+      "Inter Miami"
+    ],
+    "leagues": [
+      "LaLiga",
+      "MLS"
+    ],
+    "honours": [
+      "champions",
+      "euro"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "evra",
+    "name": "Patrice Evra",
+    "aliases": [
+      "Evra",
+      "Patrice Evra"
+    ],
+    "nationality": "Francia",
+    "region": "Europa",
+    "positions": [
+      "LI"
+    ],
+    "clubs": [
+      "Monaco",
+      "Manchester United",
+      "Juventus",
+      "Marseille"
+    ],
+    "leagues": [
+      "Ligue 1",
+      "Premier League",
+      "Serie A"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "alaba",
+    "name": "David Alaba",
+    "aliases": [
+      "Alaba",
+      "David Alaba"
+    ],
+    "nationality": "Austria",
+    "region": "Europa",
+    "positions": [
+      "LI",
+      "DFC",
+      "MCD",
+      "MC"
+    ],
+    "clubs": [
+      "Austria Viena",
+      "Bayern Múnich",
+      "Real Madrid"
+    ],
+    "leagues": [
+      "Bundesliga Austria",
+      "Bundesliga",
+      "LaLiga"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": false,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Alemania",
+      "España"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "brehme",
+    "name": "Andreas Brehme",
+    "aliases": [
+      "Brehme",
+      "Andreas Brehme"
+    ],
+    "nationality": "Alemania",
+    "region": "Europa",
+    "positions": [
+      "LI",
+      "MI"
+    ],
+    "clubs": [
+      "Kaiserslautern",
+      "Bayern Múnich",
+      "Inter"
+    ],
+    "leagues": [
+      "Bundesliga",
+      "Serie A"
+    ],
+    "honours": [
+      "world_cup"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Alemania",
+      "Italia"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 1,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "nilton-santos",
+    "name": "Nílton Santos",
+    "aliases": [
+      "Nilton Santos",
+      "A Enciclopedia",
+      "Santos"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "LI",
+      "DFC"
+    ],
+    "clubs": [
+      "Botafogo"
+    ],
+    "leagues": [
+      "Brasileirão"
+    ],
+    "honours": [
+      "world_cup"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": true,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "juan-vargas",
+    "name": "Juan Manuel Vargas",
+    "aliases": [
+      "Juan Vargas",
+      "Loco Vargas",
+      "Vargas"
+    ],
+    "nationality": "Perú",
+    "region": "Sudamérica",
+    "positions": [
+      "LI",
+      "MI",
+      "MC"
+    ],
+    "clubs": [
+      "Universitario",
+      "Colón",
+      "Catania",
+      "Fiorentina",
+      "Real Betis"
+    ],
+    "leagues": [
+      "Liga 1",
+      "Liga Profesional",
+      "Serie A",
+      "LaLiga"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "maldini",
+    "name": "Paolo Maldini",
+    "aliases": [
+      "Maldini",
+      "Paolo Maldini"
+    ],
+    "nationality": "Italia",
+    "region": "Europa",
+    "positions": [
+      "DFC",
+      "LI"
+    ],
+    "clubs": [
+      "Milan"
+    ],
+    "leagues": [
+      "Serie A"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": true,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "beckenbauer",
+    "name": "Franz Beckenbauer",
+    "aliases": [
+      "Beckenbauer",
+      "El Kaiser"
+    ],
+    "nationality": "Alemania",
+    "region": "Europa",
+    "positions": [
+      "DFC",
+      "MCD"
+    ],
+    "clubs": [
+      "Bayern Múnich",
+      "Hamburgo",
+      "New York Cosmos"
+    ],
+    "leagues": [
+      "Bundesliga",
+      "NASL"
+    ],
+    "honours": [
+      "world_cup",
+      "euro",
+      "champions",
+      "ballon_dor"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Alemania",
+      "Estados Unidos"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "baresi",
+    "name": "Franco Baresi",
+    "aliases": [
+      "Baresi",
+      "Franco Baresi"
+    ],
+    "nationality": "Italia",
+    "region": "Europa",
+    "positions": [
+      "DFC"
+    ],
+    "clubs": [
+      "Milan"
+    ],
+    "leagues": [
+      "Serie A"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": true,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "sergio-ramos",
+    "name": "Sergio Ramos",
+    "aliases": [
+      "Ramos",
+      "Sergio Ramos"
+    ],
+    "nationality": "España",
+    "region": "Europa",
+    "positions": [
+      "DFC",
+      "LD"
+    ],
+    "clubs": [
+      "Sevilla",
+      "Real Madrid",
+      "PSG"
+    ],
+    "leagues": [
+      "LaLiga",
+      "Ligue 1"
+    ],
+    "honours": [
+      "world_cup",
+      "euro",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "España",
+      "Francia"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "puyol",
+    "name": "Carles Puyol",
+    "aliases": [
+      "Puyol",
+      "Carles Puyol"
+    ],
+    "nationality": "España",
+    "region": "Europa",
+    "positions": [
+      "DFC",
+      "LD"
+    ],
+    "clubs": [
+      "Barcelona"
+    ],
+    "leagues": [
+      "LaLiga"
+    ],
+    "honours": [
+      "world_cup",
+      "euro",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": true,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "nesta",
+    "name": "Alessandro Nesta",
+    "aliases": [
+      "Nesta",
+      "Alessandro Nesta"
+    ],
+    "nationality": "Italia",
+    "region": "Europa",
+    "positions": [
+      "DFC"
+    ],
+    "clubs": [
+      "Lazio",
+      "Milan",
+      "Montreal Impact"
+    ],
+    "leagues": [
+      "Serie A",
+      "MLS"
+    ],
+    "honours": [
+      "world_cup",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "cannavaro",
+    "name": "Fabio Cannavaro",
+    "aliases": [
+      "Cannavaro",
+      "Fabio Cannavaro"
+    ],
+    "nationality": "Italia",
+    "region": "Europa",
+    "positions": [
+      "DFC"
+    ],
+    "clubs": [
+      "Napoli",
+      "Parma",
+      "Inter",
+      "Juventus",
+      "Real Madrid"
+    ],
+    "leagues": [
+      "Serie A",
+      "LaLiga"
+    ],
+    "honours": [
+      "world_cup",
+      "ballon_dor"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Italia",
+      "España"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "thiago-silva",
+    "name": "Thiago Silva",
+    "aliases": [
+      "Thiago Silva",
+      "Silva"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "DFC"
+    ],
+    "clubs": [
+      "Fluminense",
+      "Milan",
+      "PSG",
+      "Chelsea"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "Serie A",
+      "Ligue 1",
+      "Premier League"
+    ],
+    "honours": [
+      "champions",
+      "copa_america"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Italia",
+      "Francia"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "lucio",
+    "name": "Lúcio",
+    "aliases": [
+      "Lucio"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "DFC"
+    ],
+    "clubs": [
+      "Internacional",
+      "Bayer Leverkusen",
+      "Bayern Múnich",
+      "Inter",
+      "Juventus",
+      "São Paulo"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "Bundesliga",
+      "Serie A"
+    ],
+    "honours": [
+      "world_cup",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Alemania",
+      "Italia"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "van-dijk",
+    "name": "Virgil van Dijk",
+    "aliases": [
+      "Van Dijk",
+      "Virgil Van Dijk",
+      "Dijk"
+    ],
+    "nationality": "Países Bajos",
+    "region": "Europa",
+    "positions": [
+      "DFC"
+    ],
+    "clubs": [
+      "Groningen",
+      "Celtic",
+      "Southampton",
+      "Liverpool"
+    ],
+    "leagues": [
+      "Eredivisie",
+      "Premiership Escocia",
+      "Premier League"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Escocia",
+      "Inglaterra"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "kompany",
+    "name": "Vincent Kompany",
+    "aliases": [
+      "Kompany",
+      "Vincent Kompany"
+    ],
+    "nationality": "Bélgica",
+    "region": "Europa",
+    "positions": [
+      "DFC",
+      "MCD"
+    ],
+    "clubs": [
+      "Anderlecht",
+      "Hamburgo",
+      "Manchester City"
+    ],
+    "leagues": [
+      "Pro League",
+      "Bundesliga",
+      "Premier League"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Bélgica",
+      "Inglaterra"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "john-terry",
+    "name": "John Terry",
+    "aliases": [
+      "Terry",
+      "John Terry"
+    ],
+    "nationality": "Inglaterra",
+    "region": "Europa",
+    "positions": [
+      "DFC"
+    ],
+    "clubs": [
+      "Chelsea",
+      "Aston Villa"
+    ],
+    "leagues": [
+      "Premier League",
+      "Championship"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "ferdinand",
+    "name": "Rio Ferdinand",
+    "aliases": [
+      "Rio Ferdinand",
+      "Ferdinand"
+    ],
+    "nationality": "Inglaterra",
+    "region": "Europa",
+    "positions": [
+      "DFC"
+    ],
+    "clubs": [
+      "West Ham",
+      "Leeds United",
+      "Manchester United",
+      "QPR"
+    ],
+    "leagues": [
+      "Premier League"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "vidic",
+    "name": "Nemanja Vidić",
+    "aliases": [
+      "Vidic",
+      "Nemanja Vidic"
+    ],
+    "nationality": "Serbia",
+    "region": "Europa",
+    "positions": [
+      "DFC"
+    ],
+    "clubs": [
+      "Estrella Roja",
+      "Spartak Moscú",
+      "Manchester United",
+      "Inter"
+    ],
+    "leagues": [
+      "Superliga Serbia",
+      "Premier League",
+      "Serie A"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Serbia",
+      "Inglaterra"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "varane",
+    "name": "Raphaël Varane",
+    "aliases": [
+      "Varane",
+      "Raphael Varane"
+    ],
+    "nationality": "Francia",
+    "region": "Europa",
+    "positions": [
+      "DFC"
+    ],
+    "clubs": [
+      "Lens",
+      "Real Madrid",
+      "Manchester United"
+    ],
+    "leagues": [
+      "Ligue 1",
+      "LaLiga",
+      "Premier League"
+    ],
+    "honours": [
+      "world_cup",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "pique",
+    "name": "Gerard Piqué",
+    "aliases": [
+      "Pique",
+      "Gerard Pique"
+    ],
+    "nationality": "España",
+    "region": "Europa",
+    "positions": [
+      "DFC"
+    ],
+    "clubs": [
+      "Manchester United",
+      "Zaragoza",
+      "Barcelona"
+    ],
+    "leagues": [
+      "Premier League",
+      "LaLiga"
+    ],
+    "honours": [
+      "world_cup",
+      "euro",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Inglaterra",
+      "España"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "godin",
+    "name": "Diego Godín",
+    "aliases": [
+      "Godin",
+      "Diego Godin"
+    ],
+    "nationality": "Uruguay",
+    "region": "Sudamérica",
+    "positions": [
+      "DFC"
+    ],
+    "clubs": [
+      "Cerro",
+      "Nacional",
+      "Villarreal",
+      "Atlético de Madrid",
+      "Inter"
+    ],
+    "leagues": [
+      "Primera División Uruguay",
+      "LaLiga",
+      "Serie A"
+    ],
+    "honours": [
+      "copa_america"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "passarella",
+    "name": "Daniel Passarella",
+    "aliases": [
+      "Passarella",
+      "Daniel Passarella"
+    ],
+    "nationality": "Argentina",
+    "region": "Sudamérica",
+    "positions": [
+      "DFC"
+    ],
+    "clubs": [
+      "River Plate",
+      "Fiorentina",
+      "Inter"
+    ],
+    "leagues": [
+      "Liga Profesional",
+      "Serie A"
+    ],
+    "honours": [
+      "world_cup"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "ayala",
+    "name": "Roberto Ayala",
+    "aliases": [
+      "Ayala",
+      "Ratón Ayala"
+    ],
+    "nationality": "Argentina",
+    "region": "Sudamérica",
+    "positions": [
+      "DFC"
+    ],
+    "clubs": [
+      "Ferro",
+      "River Plate",
+      "Napoli",
+      "Milan",
+      "Valencia"
+    ],
+    "leagues": [
+      "Liga Profesional",
+      "Serie A",
+      "LaLiga"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "chumpitaz",
+    "name": "Héctor Chumpitaz",
+    "aliases": [
+      "Chumpitaz",
+      "Hector Chumpitaz",
+      "Capitán de América"
+    ],
+    "nationality": "Perú",
+    "region": "Sudamérica",
+    "positions": [
+      "DFC"
+    ],
+    "clubs": [
+      "Deportivo Municipal",
+      "Universitario",
+      "Atlas",
+      "Sporting Cristal"
+    ],
+    "leagues": [
+      "Liga 1",
+      "Liga MX"
+    ],
+    "honours": [
+      "copa_america"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "ruggeri",
+    "name": "Óscar Ruggeri",
+    "aliases": [
+      "Ruggeri",
+      "Oscar Ruggeri"
+    ],
+    "nationality": "Argentina",
+    "region": "Sudamérica",
+    "positions": [
+      "DFC"
+    ],
+    "clubs": [
+      "Boca Juniors",
+      "River Plate",
+      "Real Madrid",
+      "Vélez Sarsfield",
+      "San Lorenzo"
+    ],
+    "leagues": [
+      "Liga Profesional",
+      "LaLiga"
+    ],
+    "honours": [
+      "world_cup",
+      "copa_america",
+      "libertadores"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Argentina",
+      "España"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "pepe",
+    "name": "Pepe",
+    "aliases": [
+      "Kepler Pepe",
+      "Pepe"
+    ],
+    "nationality": "Portugal",
+    "region": "Europa",
+    "positions": [
+      "DFC"
+    ],
+    "clubs": [
+      "Marítimo",
+      "Porto",
+      "Real Madrid",
+      "Beşiktaş"
+    ],
+    "leagues": [
+      "Primeira Liga",
+      "LaLiga",
+      "Süper Lig"
+    ],
+    "honours": [
+      "euro",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Portugal",
+      "España"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "hierro",
+    "name": "Fernando Hierro",
+    "aliases": [
+      "Hierro",
+      "Fernando Hierro"
+    ],
+    "nationality": "España",
+    "region": "Europa",
+    "positions": [
+      "DFC",
+      "MCD"
+    ],
+    "clubs": [
+      "Valladolid",
+      "Real Madrid",
+      "Bolton"
+    ],
+    "leagues": [
+      "LaLiga",
+      "Premier League"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "desailly",
+    "name": "Marcel Desailly",
+    "aliases": [
+      "Desailly",
+      "Marcel Desailly"
+    ],
+    "nationality": "Francia",
+    "region": "Europa",
+    "positions": [
+      "DFC",
+      "MCD"
+    ],
+    "clubs": [
+      "Nantes",
+      "Marseille",
+      "Milan",
+      "Chelsea"
+    ],
+    "leagues": [
+      "Ligue 1",
+      "Serie A",
+      "Premier League"
+    ],
+    "honours": [
+      "world_cup",
+      "euro",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Francia",
+      "Italia",
+      "Inglaterra"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "zambrano",
+    "name": "Carlos Zambrano",
+    "aliases": [
+      "Zambrano",
+      "Carlos Zambrano"
+    ],
+    "nationality": "Perú",
+    "region": "Sudamérica",
+    "positions": [
+      "DFC"
+    ],
+    "clubs": [
+      "Schalke 04",
+      "Eintracht Frankfurt",
+      "Rubin Kazán",
+      "Boca Juniors",
+      "Alianza Lima"
+    ],
+    "leagues": [
+      "Bundesliga",
+      "Premier Liga Rusia",
+      "Liga Profesional",
+      "Liga 1"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "acasiete",
+    "name": "Santiago Acasiete",
+    "aliases": [
+      "Acasiete",
+      "Santiago Acasiete"
+    ],
+    "nationality": "Perú",
+    "region": "Sudamérica",
+    "positions": [
+      "DFC"
+    ],
+    "clubs": [
+      "Cienciano",
+      "Almería"
+    ],
+    "leagues": [
+      "Liga 1",
+      "LaLiga"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "UNDER_50",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "busquets",
+    "name": "Sergio Busquets",
+    "aliases": [
+      "Busquets",
+      "Sergio Busquets"
+    ],
+    "nationality": "España",
+    "region": "Europa",
+    "positions": [
+      "MCD",
+      "MC"
+    ],
+    "clubs": [
+      "Barcelona",
+      "Inter Miami"
+    ],
+    "leagues": [
+      "LaLiga",
+      "MLS"
+    ],
+    "honours": [
+      "world_cup",
+      "euro",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "casemiro",
+    "name": "Casemiro",
+    "aliases": [
+      "Carlos Casemiro",
+      "Casemiro"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "MCD",
+      "MC"
+    ],
+    "clubs": [
+      "São Paulo",
+      "Porto",
+      "Real Madrid",
+      "Manchester United"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "Primeira Liga",
+      "LaLiga",
+      "Premier League"
+    ],
+    "honours": [
+      "champions",
+      "copa_america"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "makelele",
+    "name": "Claude Makélélé",
+    "aliases": [
+      "Makelele",
+      "Claude Makelele"
+    ],
+    "nationality": "Francia",
+    "region": "Europa",
+    "positions": [
+      "MCD",
+      "MC"
+    ],
+    "clubs": [
+      "Nantes",
+      "Marseille",
+      "Celta",
+      "Real Madrid",
+      "Chelsea",
+      "PSG"
+    ],
+    "leagues": [
+      "Ligue 1",
+      "LaLiga",
+      "Premier League"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Francia",
+      "España",
+      "Inglaterra"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "kante",
+    "name": "N’Golo Kanté",
+    "aliases": [
+      "Kante",
+      "N Golo Kante",
+      "N’Golo Kante"
+    ],
+    "nationality": "Francia",
+    "region": "Europa",
+    "positions": [
+      "MCD",
+      "MC"
+    ],
+    "clubs": [
+      "Caen",
+      "Leicester City",
+      "Chelsea",
+      "Al-Ittihad"
+    ],
+    "leagues": [
+      "Ligue 1",
+      "Premier League",
+      "Saudi Pro League"
+    ],
+    "honours": [
+      "world_cup",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "rodri",
+    "name": "Rodri",
+    "aliases": [
+      "Rodrigo Hernández",
+      "Rodri Hernandez"
+    ],
+    "nationality": "España",
+    "region": "Europa",
+    "positions": [
+      "MCD",
+      "MC"
+    ],
+    "clubs": [
+      "Villarreal",
+      "Atlético de Madrid",
+      "Manchester City"
+    ],
+    "leagues": [
+      "LaLiga",
+      "Premier League"
+    ],
+    "honours": [
+      "champions",
+      "euro",
+      "ballon_dor"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [
+      "Eurocopa",
+      "Champions League"
+    ],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "redondo",
+    "name": "Fernando Redondo",
+    "aliases": [
+      "Redondo",
+      "Fernando Redondo"
+    ],
+    "nationality": "Argentina",
+    "region": "Sudamérica",
+    "positions": [
+      "MCD",
+      "MC"
+    ],
+    "clubs": [
+      "Argentinos Juniors",
+      "Tenerife",
+      "Real Madrid",
+      "Milan"
+    ],
+    "leagues": [
+      "Liga Profesional",
+      "LaLiga",
+      "Serie A"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "UNDER_50",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "España",
+      "Italia"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "mascherano",
+    "name": "Javier Mascherano",
+    "aliases": [
+      "Mascherano",
+      "Javier Mascherano"
+    ],
+    "nationality": "Argentina",
+    "region": "Sudamérica",
+    "positions": [
+      "MCD",
+      "DFC",
+      "MC"
+    ],
+    "clubs": [
+      "River Plate",
+      "Corinthians",
+      "Liverpool",
+      "Barcelona"
+    ],
+    "leagues": [
+      "Liga Profesional",
+      "Brasileirão",
+      "Premier League",
+      "LaLiga"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Argentina",
+      "España"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "xabi-alonso",
+    "name": "Xabi Alonso",
+    "aliases": [
+      "Xabi Alonso",
+      "Alonso"
+    ],
+    "nationality": "España",
+    "region": "Europa",
+    "positions": [
+      "MCD",
+      "MC"
+    ],
+    "clubs": [
+      "Real Sociedad",
+      "Liverpool",
+      "Real Madrid",
+      "Bayern Múnich"
+    ],
+    "leagues": [
+      "LaLiga",
+      "Premier League",
+      "Bundesliga"
+    ],
+    "honours": [
+      "world_cup",
+      "euro",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "España",
+      "Alemania"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "pirlo",
+    "name": "Andrea Pirlo",
+    "aliases": [
+      "Pirlo",
+      "Andrea Pirlo"
+    ],
+    "nationality": "Italia",
+    "region": "Europa",
+    "positions": [
+      "MC",
+      "MCD"
+    ],
+    "clubs": [
+      "Brescia",
+      "Inter",
+      "Milan",
+      "Juventus",
+      "New York City"
+    ],
+    "leagues": [
+      "Serie A",
+      "MLS"
+    ],
+    "honours": [
+      "world_cup",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "modric",
+    "name": "Luka Modrić",
+    "aliases": [
+      "Modric",
+      "Luka Modric"
+    ],
+    "nationality": "Croacia",
+    "region": "Europa",
+    "positions": [
+      "MC",
+      "MCO"
+    ],
+    "clubs": [
+      "Dinamo Zagreb",
+      "Tottenham",
+      "Real Madrid"
+    ],
+    "leagues": [
+      "Liga Croata",
+      "Premier League",
+      "LaLiga"
+    ],
+    "honours": [
+      "champions",
+      "ballon_dor"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Croacia",
+      "España"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [
+      "Mundial"
+    ],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "kroos",
+    "name": "Toni Kroos",
+    "aliases": [
+      "Kroos",
+      "Toni Kroos"
+    ],
+    "nationality": "Alemania",
+    "region": "Europa",
+    "positions": [
+      "MC",
+      "MCD"
+    ],
+    "clubs": [
+      "Bayern Múnich",
+      "Bayer Leverkusen",
+      "Real Madrid"
+    ],
+    "leagues": [
+      "Bundesliga",
+      "LaLiga"
+    ],
+    "honours": [
+      "world_cup",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Alemania",
+      "España"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "xavi",
+    "name": "Xavi Hernández",
+    "aliases": [
+      "Xavi",
+      "Xavi Hernandez",
+      "Hernández"
+    ],
+    "nationality": "España",
+    "region": "Europa",
+    "positions": [
+      "MC",
+      "MCD"
+    ],
+    "clubs": [
+      "Barcelona",
+      "Al-Sadd"
+    ],
+    "leagues": [
+      "LaLiga",
+      "Qatar Stars League"
+    ],
+    "honours": [
+      "world_cup",
+      "euro",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "España",
+      "Catar"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [
+      "Eurocopa"
+    ],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "iniesta",
+    "name": "Andrés Iniesta",
+    "aliases": [
+      "Iniesta",
+      "Andres Iniesta"
+    ],
+    "nationality": "España",
+    "region": "Europa",
+    "positions": [
+      "MC",
+      "MCO",
+      "MI"
+    ],
+    "clubs": [
+      "Barcelona",
+      "Vissel Kobe",
+      "Emirates Club"
+    ],
+    "leagues": [
+      "LaLiga",
+      "J1 League",
+      "UAE Pro League"
+    ],
+    "honours": [
+      "world_cup",
+      "euro",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "España",
+      "Japón"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 1,
+    "tournamentMvpIn": [
+      "Eurocopa"
+    ],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "seedorf",
+    "name": "Clarence Seedorf",
+    "aliases": [
+      "Seedorf",
+      "Clarence Seedorf"
+    ],
+    "nationality": "Países Bajos",
+    "region": "Europa",
+    "positions": [
+      "MC",
+      "MCO",
+      "MD"
+    ],
+    "clubs": [
+      "Ajax",
+      "Sampdoria",
+      "Real Madrid",
+      "Inter",
+      "Milan",
+      "Botafogo"
+    ],
+    "leagues": [
+      "Eredivisie",
+      "Serie A",
+      "LaLiga",
+      "Brasileirão"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Países Bajos",
+      "España",
+      "Italia"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "vieira",
+    "name": "Patrick Vieira",
+    "aliases": [
+      "Vieira",
+      "Patrick Vieira"
+    ],
+    "nationality": "Francia",
+    "region": "Europa",
+    "positions": [
+      "MC",
+      "MCD"
+    ],
+    "clubs": [
+      "Cannes",
+      "Milan",
+      "Arsenal",
+      "Juventus",
+      "Inter",
+      "Manchester City"
+    ],
+    "leagues": [
+      "Ligue 1",
+      "Serie A",
+      "Premier League"
+    ],
+    "honours": [
+      "world_cup",
+      "euro"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Inglaterra",
+      "Italia"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "lampard",
+    "name": "Frank Lampard",
+    "aliases": [
+      "Lampard",
+      "Frank Lampard"
+    ],
+    "nationality": "Inglaterra",
+    "region": "Europa",
+    "positions": [
+      "MC",
+      "MCO"
+    ],
+    "clubs": [
+      "West Ham",
+      "Chelsea",
+      "Manchester City",
+      "New York City"
+    ],
+    "leagues": [
+      "Premier League",
+      "MLS"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "gerrard",
+    "name": "Steven Gerrard",
+    "aliases": [
+      "Gerrard",
+      "Steven Gerrard"
+    ],
+    "nationality": "Inglaterra",
+    "region": "Europa",
+    "positions": [
+      "MC",
+      "MCO",
+      "MD"
+    ],
+    "clubs": [
+      "Liverpool",
+      "LA Galaxy"
+    ],
+    "leagues": [
+      "Premier League",
+      "MLS"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "scholes",
+    "name": "Paul Scholes",
+    "aliases": [
+      "Scholes",
+      "Paul Scholes"
+    ],
+    "nationality": "Inglaterra",
+    "region": "Europa",
+    "positions": [
+      "MC",
+      "MCO"
+    ],
+    "clubs": [
+      "Manchester United"
+    ],
+    "leagues": [
+      "Premier League"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": true,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "socrates",
+    "name": "Sócrates",
+    "aliases": [
+      "Socrates",
+      "Doctor Socrates"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "MC",
+      "MCO"
+    ],
+    "clubs": [
+      "Botafogo-SP",
+      "Corinthians",
+      "Fiorentina",
+      "Flamengo",
+      "Santos"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "Serie A"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "valderrama",
+    "name": "Carlos Valderrama",
+    "aliases": [
+      "Valderrama",
+      "Pibe Valderrama"
+    ],
+    "nationality": "Colombia",
+    "region": "Sudamérica",
+    "positions": [
+      "MC",
+      "MCO"
+    ],
+    "clubs": [
+      "Montpellier",
+      "Valladolid",
+      "Junior",
+      "Tampa Bay Mutiny"
+    ],
+    "leagues": [
+      "Ligue 1",
+      "LaLiga",
+      "Primera A",
+      "MLS"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "renato-tapia",
+    "name": "Renato Tapia",
+    "aliases": [
+      "Tapia",
+      "Renato Tapia"
+    ],
+    "nationality": "Perú",
+    "region": "Sudamérica",
+    "positions": [
+      "MCD",
+      "MC",
+      "DFC"
+    ],
+    "clubs": [
+      "Twente",
+      "Feyenoord",
+      "Willem II",
+      "Celta"
+    ],
+    "leagues": [
+      "Eredivisie",
+      "LaLiga"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Países Bajos",
+      "Perú"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "yotun",
+    "name": "Yoshimar Yotún",
+    "aliases": [
+      "Yotun",
+      "Yoshimar Yotun"
+    ],
+    "nationality": "Perú",
+    "region": "Sudamérica",
+    "positions": [
+      "MC",
+      "MCD",
+      "MI"
+    ],
+    "clubs": [
+      "Sporting Cristal",
+      "Vasco da Gama",
+      "Malmö",
+      "Orlando City",
+      "Cruz Azul"
+    ],
+    "leagues": [
+      "Liga 1",
+      "Brasileirão",
+      "Allsvenskan",
+      "MLS",
+      "Liga MX"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Perú",
+      "Suecia",
+      "México"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "cueto",
+    "name": "César Cueto",
+    "aliases": [
+      "Cueto",
+      "Cesar Cueto",
+      "Poeta de la Zurda"
+    ],
+    "nationality": "Perú",
+    "region": "Sudamérica",
+    "positions": [
+      "MC",
+      "MCO",
+      "MI"
+    ],
+    "clubs": [
+      "Alianza Lima",
+      "Atlético Nacional",
+      "América de Cali"
+    ],
+    "leagues": [
+      "Liga 1",
+      "Primera A"
+    ],
+    "honours": [
+      "copa_america"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Perú",
+      "Colombia"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "solano",
+    "name": "Nolberto Solano",
+    "aliases": [
+      "Solano",
+      "Nobby Solano",
+      "Nolberto Solano"
+    ],
+    "nationality": "Perú",
+    "region": "Sudamérica",
+    "positions": [
+      "MD",
+      "MC",
+      "MCO"
+    ],
+    "clubs": [
+      "Sporting Cristal",
+      "Boca Juniors",
+      "Newcastle",
+      "Aston Villa",
+      "West Ham"
+    ],
+    "leagues": [
+      "Liga 1",
+      "Liga Profesional",
+      "Premier League"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "zidane",
+    "name": "Zinedine Zidane",
+    "aliases": [
+      "Zidane",
+      "Zizou"
+    ],
+    "nationality": "Francia",
+    "region": "Europa",
+    "positions": [
+      "MCO",
+      "MC"
+    ],
+    "clubs": [
+      "Cannes",
+      "Bordeaux",
+      "Juventus",
+      "Real Madrid"
+    ],
+    "leagues": [
+      "Ligue 1",
+      "Serie A",
+      "LaLiga"
+    ],
+    "honours": [
+      "world_cup",
+      "euro",
+      "champions",
+      "ballon_dor"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Italia",
+      "España"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 3,
+    "tournamentMvpIn": [
+      "Mundial",
+      "Eurocopa"
+    ],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "platini",
+    "name": "Michel Platini",
+    "aliases": [
+      "Platini",
+      "Michel Platini"
+    ],
+    "nationality": "Francia",
+    "region": "Europa",
+    "positions": [
+      "MCO",
+      "MC"
+    ],
+    "clubs": [
+      "Nancy",
+      "Saint-Étienne",
+      "Juventus"
+    ],
+    "leagues": [
+      "Ligue 1",
+      "Serie A"
+    ],
+    "honours": [
+      "euro",
+      "champions",
+      "ballon_dor"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Francia",
+      "Italia"
+    ],
+    "topScorerIn": [
+      "Eurocopa"
+    ],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "de-bruyne",
+    "name": "Kevin De Bruyne",
+    "aliases": [
+      "De Bruyne",
+      "Kevin De Bruyne",
+      "Bruyne"
+    ],
+    "nationality": "Bélgica",
+    "region": "Europa",
+    "positions": [
+      "MCO",
+      "MC",
+      "MD"
+    ],
+    "clubs": [
+      "Genk",
+      "Chelsea",
+      "Wolfsburg",
+      "Manchester City"
+    ],
+    "leagues": [
+      "Pro League",
+      "Premier League",
+      "Bundesliga"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Bélgica",
+      "Inglaterra"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "riquelme",
+    "name": "Juan Román Riquelme",
+    "aliases": [
+      "Riquelme",
+      "Juan Roman Riquelme",
+      "Román"
+    ],
+    "nationality": "Argentina",
+    "region": "Sudamérica",
+    "positions": [
+      "MCO",
+      "MC"
+    ],
+    "clubs": [
+      "Argentinos Juniors",
+      "Boca Juniors",
+      "Barcelona",
+      "Villarreal"
+    ],
+    "leagues": [
+      "Liga Profesional",
+      "LaLiga"
+    ],
+    "honours": [
+      "libertadores"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "kaka",
+    "name": "Kaká",
+    "aliases": [
+      "Kaka",
+      "Ricardo Kaka"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "MCO",
+      "MC",
+      "SD"
+    ],
+    "clubs": [
+      "São Paulo",
+      "Milan",
+      "Real Madrid",
+      "Orlando City"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "Serie A",
+      "LaLiga",
+      "MLS"
+    ],
+    "honours": [
+      "world_cup",
+      "champions",
+      "ballon_dor"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Italia",
+      "España"
+    ],
+    "topScorerIn": [
+      "Champions League"
+    ],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "baggio",
+    "name": "Roberto Baggio",
+    "aliases": [
+      "Baggio",
+      "Roberto Baggio",
+      "Divino Codino"
+    ],
+    "nationality": "Italia",
+    "region": "Europa",
+    "positions": [
+      "MCO",
+      "SD",
+      "DC"
+    ],
+    "clubs": [
+      "Fiorentina",
+      "Juventus",
+      "Milan",
+      "Bologna",
+      "Inter",
+      "Brescia"
+    ],
+    "leagues": [
+      "Serie A"
+    ],
+    "honours": [
+      "ballon_dor"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "totti",
+    "name": "Francesco Totti",
+    "aliases": [
+      "Totti",
+      "Francesco Totti"
+    ],
+    "nationality": "Italia",
+    "region": "Europa",
+    "positions": [
+      "MCO",
+      "SD",
+      "DC"
+    ],
+    "clubs": [
+      "Roma"
+    ],
+    "leagues": [
+      "Serie A"
+    ],
+    "honours": [
+      "world_cup"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": true,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "bergkamp",
+    "name": "Dennis Bergkamp",
+    "aliases": [
+      "Bergkamp",
+      "Dennis Bergkamp"
+    ],
+    "nationality": "Países Bajos",
+    "region": "Europa",
+    "positions": [
+      "MCO",
+      "SD",
+      "DC"
+    ],
+    "clubs": [
+      "Ajax",
+      "Inter",
+      "Arsenal"
+    ],
+    "leagues": [
+      "Eredivisie",
+      "Serie A",
+      "Premier League"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Países Bajos",
+      "Inglaterra"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "hagi",
+    "name": "Gheorghe Hagi",
+    "aliases": [
+      "Hagi",
+      "Gica Hagi"
+    ],
+    "nationality": "Rumania",
+    "region": "Europa",
+    "positions": [
+      "MCO",
+      "MC",
+      "EI"
+    ],
+    "clubs": [
+      "Sportul Studențesc",
+      "Steaua",
+      "Real Madrid",
+      "Brescia",
+      "Barcelona",
+      "Galatasaray"
+    ],
+    "leagues": [
+      "Liga Rumana",
+      "LaLiga",
+      "Serie A",
+      "Süper Lig"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Rumania",
+      "Turquía"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "christian-cueva",
+    "name": "Christian Cueva",
+    "aliases": [
+      "Cueva",
+      "Christian Cueva",
+      "Aladino"
+    ],
+    "nationality": "Perú",
+    "region": "Sudamérica",
+    "positions": [
+      "MCO",
+      "MC",
+      "EI"
+    ],
+    "clubs": [
+      "Universidad San Martín",
+      "Alianza Lima",
+      "São Paulo",
+      "Krasnodar",
+      "Santos"
+    ],
+    "leagues": [
+      "Liga 1",
+      "Brasileirão",
+      "Premier Liga Rusia"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "cubillas",
+    "name": "Teófilo Cubillas",
+    "aliases": [
+      "Cubillas",
+      "Teofilo Cubillas",
+      "Nene Cubillas"
+    ],
+    "nationality": "Perú",
+    "region": "Sudamérica",
+    "positions": [
+      "MCO",
+      "MC",
+      "SD"
+    ],
+    "clubs": [
+      "Alianza Lima",
+      "Basel",
+      "Porto",
+      "Fort Lauderdale Strikers"
+    ],
+    "leagues": [
+      "Liga 1",
+      "Super League Suiza",
+      "Primeira Liga",
+      "NASL"
+    ],
+    "honours": [
+      "copa_america"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [
+      "Copa Libertadores"
+    ],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "messi",
+    "name": "Lionel Messi",
+    "aliases": [
+      "Messi",
+      "Leo Messi",
+      "Lionel Andres Messi"
+    ],
+    "nationality": "Argentina",
+    "region": "Sudamérica",
+    "positions": [
+      "ED",
+      "MCO",
+      "SD",
+      "DC"
+    ],
+    "clubs": [
+      "Barcelona",
+      "PSG",
+      "Inter Miami"
+    ],
+    "leagues": [
+      "LaLiga",
+      "Ligue 1",
+      "MLS"
+    ],
+    "honours": [
+      "world_cup",
+      "copa_america",
+      "champions",
+      "ballon_dor"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "España",
+      "Francia"
+    ],
+    "topScorerIn": [
+      "Champions League",
+      "Copa América"
+    ],
+    "worldCupFinalGoals": 2,
+    "tournamentMvpIn": [
+      "Mundial",
+      "Copa América"
+    ],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "cristiano-ronaldo",
+    "name": "Cristiano Ronaldo",
+    "aliases": [
+      "Cristiano",
+      "CR7",
+      "Cristiano Ronaldo",
+      "Ronaldo"
+    ],
+    "nationality": "Portugal",
+    "region": "Europa",
+    "positions": [
+      "EI",
+      "ED",
+      "DC"
+    ],
+    "clubs": [
+      "Sporting CP",
+      "Manchester United",
+      "Real Madrid",
+      "Juventus",
+      "Al-Nassr"
+    ],
+    "leagues": [
+      "Primeira Liga",
+      "Premier League",
+      "LaLiga",
+      "Serie A",
+      "Saudi Pro League"
+    ],
+    "honours": [
+      "euro",
+      "champions",
+      "ballon_dor"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Inglaterra",
+      "España",
+      "Italia"
+    ],
+    "topScorerIn": [
+      "Champions League",
+      "Eurocopa"
+    ],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "pele",
+    "name": "Pelé",
+    "aliases": [
+      "Pele",
+      "Edson Arantes",
+      "O Rei"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "DC",
+      "SD",
+      "MCO"
+    ],
+    "clubs": [
+      "Santos",
+      "New York Cosmos"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "NASL"
+    ],
+    "honours": [
+      "world_cup",
+      "libertadores"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Brasil",
+      "Estados Unidos"
+    ],
+    "topScorerIn": [
+      "Copa Libertadores"
+    ],
+    "worldCupFinalGoals": 3,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "maradona",
+    "name": "Diego Maradona",
+    "aliases": [
+      "Maradona",
+      "Diego Armando Maradona",
+      "Pelusa"
+    ],
+    "nationality": "Argentina",
+    "region": "Sudamérica",
+    "positions": [
+      "MCO",
+      "SD",
+      "EI"
+    ],
+    "clubs": [
+      "Argentinos Juniors",
+      "Boca Juniors",
+      "Barcelona",
+      "Napoli",
+      "Sevilla",
+      "Newell’s Old Boys"
+    ],
+    "leagues": [
+      "Liga Profesional",
+      "LaLiga",
+      "Serie A"
+    ],
+    "honours": [
+      "world_cup"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Argentina",
+      "Italia"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [
+      "Mundial"
+    ],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "ronaldo-nazario",
+    "name": "Ronaldo Nazário",
+    "aliases": [
+      "Ronaldo Nazario",
+      "Ronaldo",
+      "Fenomeno",
+      "El Fenómeno",
+      "Nazário"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "DC",
+      "SD"
+    ],
+    "clubs": [
+      "Cruzeiro",
+      "PSV",
+      "Barcelona",
+      "Inter",
+      "Real Madrid",
+      "Milan",
+      "Corinthians"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "Eredivisie",
+      "LaLiga",
+      "Serie A"
+    ],
+    "honours": [
+      "world_cup",
+      "copa_america",
+      "ballon_dor"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [
+      "Mundial",
+      "Copa América"
+    ],
+    "worldCupFinalGoals": 2,
+    "tournamentMvpIn": [
+      "Mundial",
+      "Copa América"
+    ],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "ronaldinho",
+    "name": "Ronaldinho",
+    "aliases": [
+      "Ronaldinho Gaucho",
+      "Ronaldinho",
+      "Dinho"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "EI",
+      "MCO",
+      "SD"
+    ],
+    "clubs": [
+      "Grêmio",
+      "PSG",
+      "Barcelona",
+      "Milan",
+      "Flamengo",
+      "Atlético Mineiro",
+      "Querétaro",
+      "Fluminense"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "Ligue 1",
+      "LaLiga",
+      "Serie A",
+      "Liga MX"
+    ],
+    "honours": [
+      "world_cup",
+      "copa_america",
+      "champions",
+      "libertadores",
+      "ballon_dor"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "España",
+      "Italia"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "neymar",
+    "name": "Neymar",
+    "aliases": [
+      "Neymar Jr",
+      "Neymar"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "EI",
+      "MCO",
+      "SD"
+    ],
+    "clubs": [
+      "Santos",
+      "Barcelona",
+      "PSG",
+      "Al-Hilal"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "LaLiga",
+      "Ligue 1",
+      "Saudi Pro League"
+    ],
+    "honours": [
+      "champions",
+      "libertadores"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "España",
+      "Francia"
+    ],
+    "topScorerIn": [
+      "Champions League",
+      "Copa Libertadores"
+    ],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "mbappe",
+    "name": "Kylian Mbappé",
+    "aliases": [
+      "Mbappe",
+      "Kylian Mbappe"
+    ],
+    "nationality": "Francia",
+    "region": "Europa",
+    "positions": [
+      "EI",
+      "DC",
+      "ED"
+    ],
+    "clubs": [
+      "Monaco",
+      "PSG",
+      "Real Madrid"
+    ],
+    "leagues": [
+      "Ligue 1",
+      "LaLiga"
+    ],
+    "honours": [
+      "world_cup"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Francia",
+      "España"
+    ],
+    "topScorerIn": [
+      "Mundial",
+      "Champions League"
+    ],
+    "worldCupFinalGoals": 4,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "salah",
+    "name": "Mohamed Salah",
+    "aliases": [
+      "Salah",
+      "Mo Salah"
+    ],
+    "nationality": "Egipto",
+    "region": "África",
+    "positions": [
+      "ED",
+      "DC"
+    ],
+    "clubs": [
+      "Basel",
+      "Chelsea",
+      "Fiorentina",
+      "Roma",
+      "Liverpool"
+    ],
+    "leagues": [
+      "Super League Suiza",
+      "Premier League",
+      "Serie A"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": false,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Suiza",
+      "Inglaterra"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "mane",
+    "name": "Sadio Mané",
+    "aliases": [
+      "Mane",
+      "Sadio Mane"
+    ],
+    "nationality": "Senegal",
+    "region": "África",
+    "positions": [
+      "EI",
+      "DC",
+      "ED"
+    ],
+    "clubs": [
+      "Metz",
+      "Salzburg",
+      "Southampton",
+      "Liverpool",
+      "Bayern Múnich",
+      "Al-Nassr"
+    ],
+    "leagues": [
+      "Ligue 1",
+      "Bundesliga Austria",
+      "Premier League",
+      "Bundesliga",
+      "Saudi Pro League"
+    ],
+    "honours": [
+      "champions",
+      "afcon"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": false,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Austria",
+      "Inglaterra",
+      "Alemania"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [
+      "Copa Africana"
+    ],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "figo",
+    "name": "Luís Figo",
+    "aliases": [
+      "Figo",
+      "Luis Figo"
+    ],
+    "nationality": "Portugal",
+    "region": "Europa",
+    "positions": [
+      "ED",
+      "MCO",
+      "MD"
+    ],
+    "clubs": [
+      "Sporting CP",
+      "Barcelona",
+      "Real Madrid",
+      "Inter"
+    ],
+    "leagues": [
+      "Primeira Liga",
+      "LaLiga",
+      "Serie A"
+    ],
+    "honours": [
+      "champions",
+      "ballon_dor"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "España",
+      "Italia"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "rivaldo",
+    "name": "Rivaldo",
+    "aliases": [
+      "Rivaldo"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "EI",
+      "MCO",
+      "SD"
+    ],
+    "clubs": [
+      "Palmeiras",
+      "Deportivo La Coruña",
+      "Barcelona",
+      "Milan",
+      "Olympiacos"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "LaLiga",
+      "Serie A",
+      "Superliga Grecia"
+    ],
+    "honours": [
+      "world_cup",
+      "copa_america",
+      "champions",
+      "ballon_dor"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Brasil",
+      "España",
+      "Italia"
+    ],
+    "topScorerIn": [
+      "Copa América"
+    ],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [
+      "Copa América"
+    ],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "garrincha",
+    "name": "Garrincha",
+    "aliases": [
+      "Garrincha",
+      "Mané Garrincha"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "ED",
+      "MD"
+    ],
+    "clubs": [
+      "Botafogo",
+      "Corinthians",
+      "Flamengo"
+    ],
+    "leagues": [
+      "Brasileirão"
+    ],
+    "honours": [
+      "world_cup"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "jairzinho",
+    "name": "Jairzinho",
+    "aliases": [
+      "Jairzinho",
+      "Furacão"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "ED",
+      "DC"
+    ],
+    "clubs": [
+      "Botafogo",
+      "Marseille",
+      "Cruzeiro"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "Ligue 1"
+    ],
+    "honours": [
+      "world_cup",
+      "libertadores"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 1,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "di-maria",
+    "name": "Ángel Di María",
+    "aliases": [
+      "Di Maria",
+      "Angel Di Maria",
+      "Fideo",
+      "María"
+    ],
+    "nationality": "Argentina",
+    "region": "Sudamérica",
+    "positions": [
+      "ED",
+      "EI",
+      "MCO"
+    ],
+    "clubs": [
+      "Rosario Central",
+      "Benfica",
+      "Real Madrid",
+      "Manchester United",
+      "PSG",
+      "Juventus"
+    ],
+    "leagues": [
+      "Liga Profesional",
+      "Primeira Liga",
+      "LaLiga",
+      "Premier League",
+      "Ligue 1",
+      "Serie A"
+    ],
+    "honours": [
+      "world_cup",
+      "copa_america",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": false,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Portugal",
+      "España",
+      "Francia"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 1,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "robben",
+    "name": "Arjen Robben",
+    "aliases": [
+      "Robben",
+      "Arjen Robben"
+    ],
+    "nationality": "Países Bajos",
+    "region": "Europa",
+    "positions": [
+      "ED",
+      "MD"
+    ],
+    "clubs": [
+      "Groningen",
+      "PSV",
+      "Chelsea",
+      "Real Madrid",
+      "Bayern Múnich"
+    ],
+    "leagues": [
+      "Eredivisie",
+      "Premier League",
+      "LaLiga",
+      "Bundesliga"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Inglaterra",
+      "España",
+      "Alemania"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "ribery",
+    "name": "Franck Ribéry",
+    "aliases": [
+      "Ribery",
+      "Franck Ribery"
+    ],
+    "nationality": "Francia",
+    "region": "Europa",
+    "positions": [
+      "EI",
+      "MI"
+    ],
+    "clubs": [
+      "Metz",
+      "Galatasaray",
+      "Marseille",
+      "Bayern Múnich",
+      "Fiorentina",
+      "Salernitana"
+    ],
+    "leagues": [
+      "Ligue 1",
+      "Süper Lig",
+      "Bundesliga",
+      "Serie A"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "henry",
+    "name": "Thierry Henry",
+    "aliases": [
+      "Henry",
+      "Thierry Henry",
+      "Titi"
+    ],
+    "nationality": "Francia",
+    "region": "Europa",
+    "positions": [
+      "EI",
+      "DC",
+      "SD"
+    ],
+    "clubs": [
+      "Monaco",
+      "Juventus",
+      "Arsenal",
+      "Barcelona",
+      "New York Red Bulls"
+    ],
+    "leagues": [
+      "Ligue 1",
+      "Serie A",
+      "Premier League",
+      "LaLiga",
+      "MLS"
+    ],
+    "honours": [
+      "world_cup",
+      "euro",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Francia",
+      "Inglaterra",
+      "España"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "cruyff",
+    "name": "Johan Cruyff",
+    "aliases": [
+      "Cruyff",
+      "Johan Cruyff"
+    ],
+    "nationality": "Países Bajos",
+    "region": "Europa",
+    "positions": [
+      "MCO",
+      "SD",
+      "DC",
+      "EI"
+    ],
+    "clubs": [
+      "Ajax",
+      "Barcelona",
+      "Los Angeles Aztecs",
+      "Washington Diplomats",
+      "Levante",
+      "Feyenoord"
+    ],
+    "leagues": [
+      "Eredivisie",
+      "LaLiga",
+      "NASL"
+    ],
+    "honours": [
+      "champions",
+      "ballon_dor"
+    ],
+    "international": true,
+    "capsTier": "UNDER_50",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Países Bajos",
+      "España"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [
+      "Mundial"
+    ],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "george-best",
+    "name": "George Best",
+    "aliases": [
+      "Best",
+      "George Best"
+    ],
+    "nationality": "Irlanda del Norte",
+    "region": "Europa",
+    "positions": [
+      "ED",
+      "EI",
+      "SD"
+    ],
+    "clubs": [
+      "Manchester United",
+      "Los Angeles Aztecs",
+      "Fort Lauderdale Strikers"
+    ],
+    "leagues": [
+      "Premier League",
+      "NASL"
+    ],
+    "honours": [
+      "champions",
+      "ballon_dor"
+    ],
+    "international": true,
+    "capsTier": "UNDER_50",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "stoichkov",
+    "name": "Hristo Stoichkov",
+    "aliases": [
+      "Stoichkov",
+      "Hristo Stoichkov"
+    ],
+    "nationality": "Bulgaria",
+    "region": "Europa",
+    "positions": [
+      "EI",
+      "DC",
+      "SD"
+    ],
+    "clubs": [
+      "CSKA Sofía",
+      "Barcelona",
+      "Parma",
+      "Chicago Fire"
+    ],
+    "leagues": [
+      "Liga Bulgaria",
+      "LaLiga",
+      "Serie A",
+      "MLS"
+    ],
+    "honours": [
+      "champions",
+      "ballon_dor"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Bulgaria",
+      "España"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "bale",
+    "name": "Gareth Bale",
+    "aliases": [
+      "Bale",
+      "Gareth Bale"
+    ],
+    "nationality": "Gales",
+    "region": "Europa",
+    "positions": [
+      "ED",
+      "EI",
+      "DC"
+    ],
+    "clubs": [
+      "Southampton",
+      "Tottenham",
+      "Real Madrid",
+      "LAFC"
+    ],
+    "leagues": [
+      "Premier League",
+      "LaLiga",
+      "MLS"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": false,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "alexis-sanchez",
+    "name": "Alexis Sánchez",
+    "aliases": [
+      "Alexis",
+      "Alexis Sanchez",
+      "Sánchez"
+    ],
+    "nationality": "Chile",
+    "region": "Sudamérica",
+    "positions": [
+      "EI",
+      "ED",
+      "DC"
+    ],
+    "clubs": [
+      "Cobreloa",
+      "River Plate",
+      "Udinese",
+      "Barcelona",
+      "Arsenal",
+      "Manchester United",
+      "Inter",
+      "Marseille"
+    ],
+    "leagues": [
+      "Primera Chile",
+      "Liga Profesional",
+      "Serie A",
+      "LaLiga",
+      "Premier League",
+      "Ligue 1"
+    ],
+    "honours": [
+      "copa_america"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": false,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Chile",
+      "Argentina",
+      "España",
+      "Italia"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [
+      "Copa América"
+    ],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "hazard",
+    "name": "Eden Hazard",
+    "aliases": [
+      "Hazard",
+      "Eden Hazard"
+    ],
+    "nationality": "Bélgica",
+    "region": "Europa",
+    "positions": [
+      "EI",
+      "MCO",
+      "ED"
+    ],
+    "clubs": [
+      "Lille",
+      "Chelsea",
+      "Real Madrid"
+    ],
+    "leagues": [
+      "Ligue 1",
+      "Premier League",
+      "LaLiga"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Inglaterra",
+      "España"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "vinicius",
+    "name": "Vinícius Júnior",
+    "aliases": [
+      "Vinicius",
+      "Vinicius Junior",
+      "Vini Jr",
+      "Júnior"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "EI",
+      "DC"
+    ],
+    "clubs": [
+      "Flamengo",
+      "Real Madrid"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "LaLiga"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "UNDER_50",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [
+      "Champions League"
+    ],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "farfan",
+    "name": "Jefferson Farfán",
+    "aliases": [
+      "Farfan",
+      "Jefferson Farfan",
+      "Foquita"
+    ],
+    "nationality": "Perú",
+    "region": "Sudamérica",
+    "positions": [
+      "ED",
+      "DC",
+      "MD"
+    ],
+    "clubs": [
+      "Alianza Lima",
+      "PSV",
+      "Schalke 04",
+      "Al-Jazira",
+      "Lokomotiv Moscú"
+    ],
+    "leagues": [
+      "Liga 1",
+      "Eredivisie",
+      "Bundesliga",
+      "UAE Pro League",
+      "Premier Liga Rusia"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Países Bajos",
+      "Perú"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "pizarro",
+    "name": "Claudio Pizarro",
+    "aliases": [
+      "Pizarro",
+      "Claudio Pizarro",
+      "Bombardero de los Andes"
+    ],
+    "nationality": "Perú",
+    "region": "Sudamérica",
+    "positions": [
+      "DC",
+      "SD"
+    ],
+    "clubs": [
+      "Deportivo Pesquero",
+      "Alianza Lima",
+      "Werder Bremen",
+      "Bayern Múnich",
+      "Chelsea",
+      "Colonia"
+    ],
+    "leagues": [
+      "Liga 1",
+      "Bundesliga",
+      "Premier League"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "lewandowski",
+    "name": "Robert Lewandowski",
+    "aliases": [
+      "Lewandowski",
+      "Robert Lewandowski",
+      "Lewa"
+    ],
+    "nationality": "Polonia",
+    "region": "Europa",
+    "positions": [
+      "DC"
+    ],
+    "clubs": [
+      "Lech Poznań",
+      "Borussia Dortmund",
+      "Bayern Múnich",
+      "Barcelona"
+    ],
+    "leagues": [
+      "Ekstraklasa",
+      "Bundesliga",
+      "LaLiga"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Alemania",
+      "España"
+    ],
+    "topScorerIn": [
+      "Champions League"
+    ],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "benzema",
+    "name": "Karim Benzema",
+    "aliases": [
+      "Benzema",
+      "Karim Benzema"
+    ],
+    "nationality": "Francia",
+    "region": "Europa",
+    "positions": [
+      "DC",
+      "SD"
+    ],
+    "clubs": [
+      "Lyon",
+      "Real Madrid",
+      "Al-Ittihad"
+    ],
+    "leagues": [
+      "Ligue 1",
+      "LaLiga",
+      "Saudi Pro League"
+    ],
+    "honours": [
+      "champions",
+      "ballon_dor"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Francia",
+      "España"
+    ],
+    "topScorerIn": [
+      "Champions League"
+    ],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [
+      "Champions League"
+    ],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "luis-suarez",
+    "name": "Luis Suárez",
+    "aliases": [
+      "Luis Suarez",
+      "Suarez",
+      "Pistolero"
+    ],
+    "nationality": "Uruguay",
+    "region": "Sudamérica",
+    "positions": [
+      "DC",
+      "SD"
+    ],
+    "clubs": [
+      "Nacional",
+      "Groningen",
+      "Ajax",
+      "Liverpool",
+      "Barcelona",
+      "Atlético de Madrid",
+      "Grêmio",
+      "Inter Miami"
+    ],
+    "leagues": [
+      "Primera División Uruguay",
+      "Eredivisie",
+      "Premier League",
+      "LaLiga",
+      "Brasileirão",
+      "MLS"
+    ],
+    "honours": [
+      "copa_america",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Países Bajos",
+      "España"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [
+      "Copa América"
+    ],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "haaland",
+    "name": "Erling Haaland",
+    "aliases": [
+      "Haaland",
+      "Erling Haaland"
+    ],
+    "nationality": "Noruega",
+    "region": "Europa",
+    "positions": [
+      "DC"
+    ],
+    "clubs": [
+      "Bryne",
+      "Molde",
+      "Salzburg",
+      "Borussia Dortmund",
+      "Manchester City"
+    ],
+    "leagues": [
+      "Eliteserien",
+      "Bundesliga Austria",
+      "Bundesliga",
+      "Premier League"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "UNDER_50",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Austria",
+      "Inglaterra"
+    ],
+    "topScorerIn": [
+      "Champions League"
+    ],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "ibrahimovic",
+    "name": "Zlatan Ibrahimović",
+    "aliases": [
+      "Zlatan",
+      "Ibrahimovic",
+      "Zlatan Ibrahimovic"
+    ],
+    "nationality": "Suecia",
+    "region": "Europa",
+    "positions": [
+      "DC",
+      "SD"
+    ],
+    "clubs": [
+      "Malmö",
+      "Ajax",
+      "Juventus",
+      "Inter",
+      "Barcelona",
+      "Milan",
+      "PSG",
+      "Manchester United",
+      "LA Galaxy"
+    ],
+    "leagues": [
+      "Allsvenskan",
+      "Eredivisie",
+      "Serie A",
+      "LaLiga",
+      "Ligue 1",
+      "Premier League",
+      "MLS"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Países Bajos",
+      "Italia",
+      "España",
+      "Francia"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "batistuta",
+    "name": "Gabriel Batistuta",
+    "aliases": [
+      "Batistuta",
+      "Gabriel Batistuta",
+      "Batigol"
+    ],
+    "nationality": "Argentina",
+    "region": "Sudamérica",
+    "positions": [
+      "DC"
+    ],
+    "clubs": [
+      "Newell’s Old Boys",
+      "River Plate",
+      "Boca Juniors",
+      "Fiorentina",
+      "Roma",
+      "Inter"
+    ],
+    "leagues": [
+      "Liga Profesional",
+      "Serie A"
+    ],
+    "honours": [
+      "copa_america"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Argentina",
+      "Italia"
+    ],
+    "topScorerIn": [
+      "Copa América"
+    ],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "crespo",
+    "name": "Hernán Crespo",
+    "aliases": [
+      "Crespo",
+      "Hernan Crespo"
+    ],
+    "nationality": "Argentina",
+    "region": "Sudamérica",
+    "positions": [
+      "DC"
+    ],
+    "clubs": [
+      "River Plate",
+      "Parma",
+      "Lazio",
+      "Inter",
+      "Chelsea",
+      "Milan",
+      "Genoa"
+    ],
+    "leagues": [
+      "Liga Profesional",
+      "Serie A",
+      "Premier League"
+    ],
+    "honours": [
+      "libertadores"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Argentina",
+      "Italia",
+      "Inglaterra"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "romario",
+    "name": "Romário",
+    "aliases": [
+      "Romario",
+      "Baixinho"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "DC",
+      "SD"
+    ],
+    "clubs": [
+      "Vasco da Gama",
+      "PSV",
+      "Barcelona",
+      "Flamengo",
+      "Valencia",
+      "Fluminense"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "Eredivisie",
+      "LaLiga"
+    ],
+    "honours": [
+      "world_cup",
+      "copa_america"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Países Bajos",
+      "España",
+      "Brasil"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [
+      "Mundial"
+    ],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "bebeto",
+    "name": "Bebeto",
+    "aliases": [
+      "Bebeto"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "DC",
+      "SD"
+    ],
+    "clubs": [
+      "Vitória",
+      "Flamengo",
+      "Vasco da Gama",
+      "Deportivo La Coruña",
+      "Sevilla"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "LaLiga"
+    ],
+    "honours": [
+      "world_cup",
+      "copa_america"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [
+      "Copa América"
+    ],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "eusebio",
+    "name": "Eusébio",
+    "aliases": [
+      "Eusebio",
+      "Pantera Negra"
+    ],
+    "nationality": "Portugal",
+    "region": "Europa",
+    "positions": [
+      "DC"
+    ],
+    "clubs": [
+      "Benfica",
+      "Boston Minutemen",
+      "Toronto Metros-Croatia"
+    ],
+    "leagues": [
+      "Primeira Liga",
+      "NASL"
+    ],
+    "honours": [
+      "champions",
+      "ballon_dor"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "gerd-muller",
+    "name": "Gerd Müller",
+    "aliases": [
+      "Gerd Muller",
+      "Der Bomber",
+      "Müller"
+    ],
+    "nationality": "Alemania",
+    "region": "Europa",
+    "positions": [
+      "DC"
+    ],
+    "clubs": [
+      "1861 Nördlingen",
+      "Bayern Múnich",
+      "Fort Lauderdale Strikers"
+    ],
+    "leagues": [
+      "Bundesliga",
+      "NASL"
+    ],
+    "honours": [
+      "world_cup",
+      "euro",
+      "champions",
+      "ballon_dor"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [
+      "Mundial",
+      "Eurocopa"
+    ],
+    "worldCupFinalGoals": 1,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "klose",
+    "name": "Miroslav Klose",
+    "aliases": [
+      "Klose",
+      "Miroslav Klose"
+    ],
+    "nationality": "Alemania",
+    "region": "Europa",
+    "positions": [
+      "DC"
+    ],
+    "clubs": [
+      "Kaiserslautern",
+      "Werder Bremen",
+      "Bayern Múnich",
+      "Lazio"
+    ],
+    "leagues": [
+      "Bundesliga",
+      "Serie A"
+    ],
+    "honours": [
+      "world_cup"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [
+      "Mundial"
+    ],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "drogba",
+    "name": "Didier Drogba",
+    "aliases": [
+      "Drogba",
+      "Didier Drogba"
+    ],
+    "nationality": "Costa de Marfil",
+    "region": "África",
+    "positions": [
+      "DC"
+    ],
+    "clubs": [
+      "Le Mans",
+      "Guingamp",
+      "Marseille",
+      "Chelsea",
+      "Galatasaray",
+      "Montreal Impact"
+    ],
+    "leagues": [
+      "Ligue 1",
+      "Premier League",
+      "Süper Lig",
+      "MLS"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Inglaterra",
+      "Turquía"
+    ],
+    "topScorerIn": [
+      "Copa Africana"
+    ],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "etoo",
+    "name": "Samuel Eto’o",
+    "aliases": [
+      "Etoo",
+      "Samuel Eto o",
+      "Samuel Eto’o",
+      "Eto'o"
+    ],
+    "nationality": "Camerún",
+    "region": "África",
+    "positions": [
+      "DC",
+      "ED"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Mallorca",
+      "Barcelona",
+      "Inter",
+      "Chelsea",
+      "Everton",
+      "Sampdoria"
+    ],
+    "leagues": [
+      "LaLiga",
+      "Serie A",
+      "Premier League"
+    ],
+    "honours": [
+      "champions",
+      "afcon"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": false,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "España",
+      "Italia"
+    ],
+    "topScorerIn": [
+      "Copa Africana"
+    ],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "shevchenko",
+    "name": "Andriy Shevchenko",
+    "aliases": [
+      "Shevchenko",
+      "Andriy Shevchenko"
+    ],
+    "nationality": "Ucrania",
+    "region": "Europa",
+    "positions": [
+      "DC"
+    ],
+    "clubs": [
+      "Dinamo Kiev",
+      "Milan",
+      "Chelsea"
+    ],
+    "leagues": [
+      "Premier Liga Ucrania",
+      "Serie A",
+      "Premier League"
+    ],
+    "honours": [
+      "champions",
+      "ballon_dor"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Ucrania",
+      "Italia"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "van-basten",
+    "name": "Marco van Basten",
+    "aliases": [
+      "Van Basten",
+      "Marco Van Basten",
+      "Basten"
+    ],
+    "nationality": "Países Bajos",
+    "region": "Europa",
+    "positions": [
+      "DC"
+    ],
+    "clubs": [
+      "Ajax",
+      "Milan"
+    ],
+    "leagues": [
+      "Eredivisie",
+      "Serie A"
+    ],
+    "honours": [
+      "euro",
+      "champions",
+      "ballon_dor"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Países Bajos",
+      "Italia"
+    ],
+    "topScorerIn": [
+      "Eurocopa"
+    ],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "van-nistelrooy",
+    "name": "Ruud van Nistelrooy",
+    "aliases": [
+      "Van Nistelrooy",
+      "Ruud Van Nistelrooy",
+      "Nistelrooy"
+    ],
+    "nationality": "Países Bajos",
+    "region": "Europa",
+    "positions": [
+      "DC"
+    ],
+    "clubs": [
+      "PSV",
+      "Manchester United",
+      "Real Madrid",
+      "Hamburgo",
+      "Málaga"
+    ],
+    "leagues": [
+      "Eredivisie",
+      "Premier League",
+      "LaLiga",
+      "Bundesliga"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Países Bajos",
+      "Inglaterra",
+      "España"
+    ],
+    "topScorerIn": [
+      "Champions League"
+    ],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "raul",
+    "name": "Raúl González",
+    "aliases": [
+      "Raul",
+      "Raul Gonzalez",
+      "González"
+    ],
+    "nationality": "España",
+    "region": "Europa",
+    "positions": [
+      "DC",
+      "SD"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Schalke 04",
+      "Al-Sadd",
+      "New York Cosmos"
+    ],
+    "leagues": [
+      "LaLiga",
+      "Bundesliga",
+      "Qatar Stars League",
+      "NASL"
+    ],
+    "honours": [
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "España",
+      "Catar"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "cavani",
+    "name": "Edinson Cavani",
+    "aliases": [
+      "Cavani",
+      "Edinson Cavani",
+      "Matador"
+    ],
+    "nationality": "Uruguay",
+    "region": "Sudamérica",
+    "positions": [
+      "DC"
+    ],
+    "clubs": [
+      "Danubio",
+      "Palermo",
+      "Napoli",
+      "PSG",
+      "Manchester United",
+      "Valencia",
+      "Boca Juniors"
+    ],
+    "leagues": [
+      "Primera División Uruguay",
+      "Serie A",
+      "Ligue 1",
+      "Premier League",
+      "LaLiga",
+      "Liga Profesional"
+    ],
+    "honours": [
+      "copa_america"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "falcao",
+    "name": "Radamel Falcao",
+    "aliases": [
+      "Falcao",
+      "Radamel Falcao",
+      "Tigre"
+    ],
+    "nationality": "Colombia",
+    "region": "Sudamérica",
+    "positions": [
+      "DC"
+    ],
+    "clubs": [
+      "River Plate",
+      "Porto",
+      "Atlético de Madrid",
+      "Monaco",
+      "Manchester United",
+      "Chelsea",
+      "Galatasaray",
+      "Rayo Vallecano"
+    ],
+    "leagues": [
+      "Liga Profesional",
+      "Primeira Liga",
+      "LaLiga",
+      "Ligue 1",
+      "Premier League",
+      "Süper Lig"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Portugal",
+      "Francia"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "aguero",
+    "name": "Sergio Agüero",
+    "aliases": [
+      "Aguero",
+      "Sergio Aguero",
+      "Kun Aguero"
+    ],
+    "nationality": "Argentina",
+    "region": "Sudamérica",
+    "positions": [
+      "DC",
+      "SD"
+    ],
+    "clubs": [
+      "Independiente",
+      "Atlético de Madrid",
+      "Manchester City",
+      "Barcelona"
+    ],
+    "leagues": [
+      "Liga Profesional",
+      "LaLiga",
+      "Premier League"
+    ],
+    "honours": [
+      "copa_america"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "forlan",
+    "name": "Diego Forlán",
+    "aliases": [
+      "Forlan",
+      "Diego Forlan"
+    ],
+    "nationality": "Uruguay",
+    "region": "Sudamérica",
+    "positions": [
+      "DC",
+      "SD"
+    ],
+    "clubs": [
+      "Independiente",
+      "Manchester United",
+      "Villarreal",
+      "Atlético de Madrid",
+      "Inter",
+      "Internacional",
+      "Cerezo Osaka",
+      "Peñarol"
+    ],
+    "leagues": [
+      "Liga Profesional",
+      "Premier League",
+      "LaLiga",
+      "Serie A",
+      "Brasileirão",
+      "J1 League",
+      "Primera División Uruguay"
+    ],
+    "honours": [
+      "copa_america"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": false,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Inglaterra",
+      "España",
+      "Uruguay"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [
+      "Mundial"
+    ],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "paolo-guerrero",
+    "name": "Paolo Guerrero",
+    "aliases": [
+      "Guerrero",
+      "Paolo Guerrero",
+      "Depredador"
+    ],
+    "nationality": "Perú",
+    "region": "Sudamérica",
+    "positions": [
+      "DC"
+    ],
+    "clubs": [
+      "Bayern Múnich",
+      "Hamburgo",
+      "Corinthians",
+      "Flamengo",
+      "Internacional",
+      "Racing Club",
+      "LDU Quito",
+      "César Vallejo",
+      "Alianza Lima"
+    ],
+    "leagues": [
+      "Bundesliga",
+      "Brasileirão",
+      "Liga Profesional",
+      "Serie A Ecuador",
+      "Liga 1"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": true,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [
+      "Copa América"
+    ],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "hugo-sanchez",
+    "name": "Hugo Sánchez",
+    "aliases": [
+      "Hugo Sanchez",
+      "Pentapichichi",
+      "Sánchez"
+    ],
+    "nationality": "México",
+    "region": "Norteamérica",
+    "positions": [
+      "DC"
+    ],
+    "clubs": [
+      "Pumas UNAM",
+      "Atlético de Madrid",
+      "Real Madrid",
+      "Rayo Vallecano",
+      "América"
+    ],
+    "leagues": [
+      "Liga MX",
+      "LaLiga"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": true,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "México",
+      "España"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "kempes",
+    "name": "Mario Kempes",
+    "aliases": [
+      "Kempes",
+      "Mario Kempes",
+      "Matador Kempes"
+    ],
+    "nationality": "Argentina",
+    "region": "Sudamérica",
+    "positions": [
+      "DC",
+      "SD"
+    ],
+    "clubs": [
+      "Instituto",
+      "Rosario Central",
+      "Valencia",
+      "River Plate"
+    ],
+    "leagues": [
+      "Liga Profesional",
+      "LaLiga"
+    ],
+    "honours": [
+      "world_cup"
+    ],
+    "international": true,
+    "capsTier": "UNDER_50",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "España",
+      "Argentina"
+    ],
+    "topScorerIn": [
+      "Mundial"
+    ],
+    "worldCupFinalGoals": 2,
+    "tournamentMvpIn": [
+      "Mundial"
+    ],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "david-villa",
+    "name": "David Villa",
+    "aliases": [
+      "Villa",
+      "David Villa",
+      "Guaje"
+    ],
+    "nationality": "España",
+    "region": "Europa",
+    "positions": [
+      "DC",
+      "EI"
+    ],
+    "clubs": [
+      "Sporting Gijón",
+      "Zaragoza",
+      "Valencia",
+      "Barcelona",
+      "Atlético de Madrid",
+      "New York City",
+      "Vissel Kobe"
+    ],
+    "leagues": [
+      "LaLiga",
+      "MLS",
+      "J1 League"
+    ],
+    "honours": [
+      "world_cup",
+      "euro",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [],
+    "topScorerIn": [
+      "Eurocopa"
+    ],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "torres",
+    "name": "Fernando Torres",
+    "aliases": [
+      "Torres",
+      "Fernando Torres",
+      "El Niño"
+    ],
+    "nationality": "España",
+    "region": "Europa",
+    "positions": [
+      "DC"
+    ],
+    "clubs": [
+      "Atlético de Madrid",
+      "Liverpool",
+      "Chelsea",
+      "Milan",
+      "Sagan Tosu"
+    ],
+    "leagues": [
+      "LaLiga",
+      "Premier League",
+      "Serie A",
+      "J1 League"
+    ],
+    "honours": [
+      "world_cup",
+      "euro",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "100_PLUS",
+    "captainClub": true,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "obitas",
+    "name": "Juan Carlos Oblitas",
+    "aliases": [
+      "Oblitas",
+      "Juan Carlos Oblitas"
+    ],
+    "nationality": "Perú",
+    "region": "Sudamérica",
+    "positions": [
+      "EI",
+      "MI",
+      "DC"
+    ],
+    "clubs": [
+      "Universitario",
+      "Elche",
+      "Veracruz",
+      "Sporting Cristal"
+    ],
+    "leagues": [
+      "Liga 1",
+      "LaLiga",
+      "Liga MX"
+    ],
+    "honours": [
+      "copa_america"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed"
+  },
+  {
+    "id": "xavi-simons",
+    "name": "Xavi Simons",
+    "aliases": [
+      "Xavi Simons",
+      "Simons"
+    ],
+    "nationality": "Países Bajos",
+    "region": "Europa",
+    "positions": [
+      "MCO",
+      "EI",
+      "ED"
+    ],
+    "clubs": [
+      "Paris Saint-Germain",
+      "PSV Eindhoven",
+      "RB Leipzig"
+    ],
+    "leagues": [
+      "Ligue 1",
+      "Eredivisie",
+      "Bundesliga"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "UNDER_50",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Francia"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed",
+    "transfermarktId": 566931
+  },
+  {
+    "id": "benjamin-sesko",
+    "name": "Benjamin Šeško",
+    "aliases": [
+      "Benjamin Sesko",
+      "Benjamin Šeško",
+      "Sesko",
+      "Šeško"
+    ],
+    "nationality": "Eslovenia",
+    "region": "Europa",
+    "positions": [
+      "DC"
+    ],
+    "clubs": [
+      "FC Liefering",
+      "Red Bull Salzburg",
+      "RB Leipzig",
+      "Manchester United"
+    ],
+    "leagues": [
+      "Bundesliga",
+      "Premier League"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "UNDER_50",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Austria"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed",
+    "transfermarktId": 627442
+  },
+  {
+    "id": "pau-cubarsi",
+    "name": "Pau Cubarsí",
+    "aliases": [
+      "Pau Cubarsi",
+      "Pau Cubarsí",
+      "Cubarsi",
+      "Cubarsí"
+    ],
+    "nationality": "España",
+    "region": "Europa",
+    "positions": [
+      "DFC"
+    ],
+    "clubs": [
+      "FC Barcelona"
+    ],
+    "leagues": [
+      "LaLiga"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "UNDER_50",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "España"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed",
+    "transfermarktId": 962110
+  },
+  {
+    "id": "nico-williams",
+    "name": "Nico Williams",
+    "aliases": [
+      "Nico Williams",
+      "Nico"
+    ],
+    "nationality": "España",
+    "region": "Europa",
+    "positions": [
+      "EI",
+      "ED"
+    ],
+    "clubs": [
+      "Athletic Club"
+    ],
+    "leagues": [
+      "LaLiga"
+    ],
+    "honours": [
+      "euro"
+    ],
+    "international": true,
+    "capsTier": "UNDER_50",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": true,
+    "dataStatus": "reviewed",
+    "transfermarktId": 709187
+  },
+  {
+    "id": "kenan-yildiz",
+    "name": "Kenan Yıldız",
+    "aliases": [
+      "Kenan Yildiz",
+      "Kenan Yıldız",
+      "Yildiz",
+      "Yıldız"
+    ],
+    "nationality": "Turquía",
+    "region": "Europa",
+    "positions": [
+      "EI",
+      "MCO",
+      "SD"
+    ],
+    "clubs": [
+      "Juventus"
+    ],
+    "leagues": [
+      "Serie A"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "UNDER_50",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed",
+    "transfermarktId": 845654
+  },
+  {
+    "id": "leny-yoro",
+    "name": "Leny Yoro",
+    "aliases": [
+      "Leny Yoro",
+      "Yoro"
+    ],
+    "nationality": "Francia",
+    "region": "Europa",
+    "positions": [
+      "DFC"
+    ],
+    "clubs": [
+      "Lille OSC",
+      "Manchester United"
+    ],
+    "leagues": [
+      "Ligue 1",
+      "Premier League"
+    ],
+    "honours": [],
+    "international": false,
+    "capsTier": "UNDER_50",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed",
+    "transfermarktId": 923831
+  },
+  {
+    "id": "estevao",
+    "name": "Estêvão",
+    "aliases": [
+      "Estevao",
+      "Estêvão",
+      "Messinho"
+    ],
+    "nationality": "Brasil",
+    "region": "Sudamérica",
+    "positions": [
+      "ED",
+      "MCO"
+    ],
+    "clubs": [
+      "Palmeiras",
+      "Chelsea"
+    ],
+    "leagues": [
+      "Brasileirão",
+      "Premier League"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "UNDER_50",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [
+      "Brasil"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed",
+    "transfermarktId": 1056993
+  },
+  {
+    "id": "jhon-duran",
+    "name": "Jhon Durán",
+    "aliases": [
+      "Jhon Duran",
+      "Jhon Durán",
+      "Duran",
+      "Durán"
+    ],
+    "nationality": "Colombia",
+    "region": "Sudamérica",
+    "positions": [
+      "DC"
+    ],
+    "clubs": [
+      "Envigado",
+      "Chicago Fire",
+      "Aston Villa",
+      "Al-Nassr",
+      "Fenerbahçe"
+    ],
+    "leagues": [
+      "Primera A",
+      "MLS",
+      "Premier League"
+    ],
+    "honours": [],
+    "international": true,
+    "capsTier": "UNDER_50",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": false,
+    "leagueChampionCountries": [],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": false,
+    "dataStatus": "reviewed",
+    "transfermarktId": 649317
+  },
+  {
+    "id": "sepp-maier",
+    "name": "Sepp Maier",
+    "aliases": [
+      "Sepp Maier",
+      "Maier",
+      "El Gato de Anzing"
+    ],
+    "nationality": "Alemania",
+    "region": "Europa",
+    "positions": [
+      "POR"
+    ],
+    "clubs": [
+      "Bayern Múnich"
+    ],
+    "leagues": [
+      "Bundesliga"
+    ],
+    "honours": [
+      "world_cup",
+      "euro",
+      "champions"
+    ],
+    "international": true,
+    "capsTier": "50_PLUS",
+    "captainClub": false,
+    "captainNational": false,
+    "clubWorldChampion": true,
+    "leagueChampionCountries": [
+      "Alemania"
+    ],
+    "topScorerIn": [],
+    "worldCupFinalGoals": 0,
+    "tournamentMvpIn": [],
+    "oneClubMan": true,
+    "dataStatus": "reviewed",
+    "transfermarktId": 89550
+  }
+]

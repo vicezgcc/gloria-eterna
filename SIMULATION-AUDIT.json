@@ -1,0 +1,31 @@
+{
+  "samples_per_scenario": 20000,
+  "equal_strength": {
+    "win": 37.66,
+    "draw": 28.04,
+    "loss": 34.29,
+    "avg_for": 1.179,
+    "avg_against": 1.113
+  },
+  "user_plus_5": {
+    "win": 50.69,
+    "draw": 27.05,
+    "loss": 22.26,
+    "avg_for": 1.445,
+    "avg_against": 0.853
+  },
+  "user_plus_10": {
+    "win": 65.12,
+    "draw": 23.43,
+    "loss": 11.45,
+    "avg_for": 1.72,
+    "avg_against": 0.569
+  },
+  "user_minus_5": {
+    "win": 24.36,
+    "draw": 27.34,
+    "loss": 48.3,
+    "avg_for": 0.903,
+    "avg_against": 1.395
+  }
+}

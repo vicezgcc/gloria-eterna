@@ -1,0 +1,78 @@
+
+> gloria-eterna@4.4.5 validate
+> npm run policy:sources && npm run validate:data && npm run audit:positions && npm run audit:ratings && npm run validate:conditions && npm run validate:gold && npm run validate:logos && npm run test:functional
+
+
+> gloria-eterna@4.4.5 policy:sources
+> node scripts/enforce-source-policy.mjs
+
+Política de fuentes aplicada a 7000 jugadores.
+
+> gloria-eterna@4.4.5 validate:data
+> node scripts/validate-data.mjs
+
+Base válida: 7000 jugadores, 7000 IDs únicos.
+Curados manualmente: 157.
+Avanzados desde datos estructurados: 6843.
+Con ID de Transfermarkt: 6957.
+Advertencias de alias: 162.
+Regresiones verificadas: Alessandro Del Piero · Paolo Rossi · Leandro Paredes · Rodrigo De Paul · Ander Herrera · Désiré Doué · João Cancelo · Cristian Romero.
+
+> gloria-eterna@4.4.5 audit:positions
+> node scripts/audit-positions.mjs
+
+Posiciones válidas: 7000 jugadores; 76 con más de una posición.
+Overrides manuales aplicados: 6.
+
+> gloria-eterna@4.4.5 audit:ratings
+> node scripts/audit-ratings.mjs
+
+Valoraciones válidas: 7000 · 120 con 90+ (1.71%) · media 76.94
+
+> gloria-eterna@4.4.5 validate:conditions
+> node scripts/validate-conditions.mjs
+
+Validación funcional de condiciones aprobada:
+- 14 tipos de plaza probados en modo normal e híbrido
+- 10 formaciones con 1 dorada y 3 plateadas posibles
+- 108 condiciones generadas y 1602 respuestas comprobadas
+- ninguna respuesta usada, inexistente, duplicada o no verificada fue aceptada
+
+> gloria-eterna@4.4.5 validate:gold
+> node scripts/validate-golden-rule.mjs
+
+Regla dorada válida:
+- la partida reserva una única plaza dorada
+- la partida reserva tres plazas plateadas
+- se registra la pérdida definitiva de la dorada
+- la interfaz aplica el bloqueo de reaparición dorada
+- la dorada perdida no reaparece al volver a la plaza
+- la interfaz reemplaza el fallo protegido con la rareza correcta
+- el fallo dorado cambia la plaza a común
+- el primer fallo consume la oportunidad dorada
+- un jugador inexistente no consume la dorada
+- un nombre ambiguo no consume la dorada
+- un jugador repetido no consume la dorada
+
+> gloria-eterna@4.4.5 validate:logos
+> node scripts/validate-logos.mjs
+
+Auditoría de imágenes válida:
+- 120 clubes con identificador y título de imagen
+- 32 rivales enlazados al mismo título canónico de su club
+- cambio de rival reinicia la imagen y la caché correctamente
+- REST Summary, Wikidata y pageimages con iniciales locales como último respaldo
+
+> gloria-eterna@4.4.5 test:functional
+> node scripts/test-functional-suite.mjs
+
+Pruebas funcionales aprobadas: 144 comprobaciones.
+Posiciones: 7116; condiciones: 7; respuestas: 118.
+Formaciones: 10/10; draft completo: sí.
+┌─────────┬────────┬─────────────┬─────────┐
+│ (index) │ target │ rivalRating │ winRate │
+├─────────┼────────┼─────────────┼─────────┤
+│ 0       │ 92     │ 84          │ 61.6    │
+│ 1       │ 86     │ 86          │ 38      │
+│ 2       │ 78     │ 90          │ 13.6    │
+└─────────┴────────┴─────────────┴─────────┘

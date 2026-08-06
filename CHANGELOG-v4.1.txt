@@ -1,0 +1,6 @@
+GLORIA ETERNA v4.1
+- Posiciones con jerarquía Transfermarkt / fallback histórico único.
+- Capitanías, títulos, goleadores, MVP y one-club man pasan a registros positivos conservadores.
+- Eliminado el estado “combinación no comprobada” durante la partida.
+- Añadida trazabilidad positionSource por jugador.
+- El validador comprueba la fuente de cada posición.

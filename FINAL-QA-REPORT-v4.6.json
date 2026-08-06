@@ -1,0 +1,50 @@
+{
+  "version": "4.6.0",
+  "status": "approved",
+  "players": 7000,
+  "added": 58,
+  "removed": 58,
+  "retainedPlayers": 6942,
+  "retainedRatingsChanged": 0,
+  "multiPositionPlayers": 277,
+  "retainedPositionChanges": 200,
+  "rating": {
+    "minimum": 71,
+    "maximum": 98,
+    "average": 77.1,
+    "over82": 1658,
+    "over90": 157
+  },
+  "winProbability": {
+    "old": {
+      "wins": 0.296,
+      "draws": 0.22273333333333334,
+      "losses": 0.4812666666666667
+    },
+    "new": {
+      "wins": 0.39863333333333334,
+      "draws": 0.23026666666666668,
+      "losses": 0.3711
+    },
+    "absoluteWinIncrease": 0.10263333333333335,
+    "relativeWinIncrease": 0.34673423423423433
+  },
+  "conditions": {
+    "commonDirectPercent": 100,
+    "silverDirectPercent": 72,
+    "completedDrafts": 30,
+    "uniqueDrafts": 30,
+    "goldPerGame": 1,
+    "silverPerGame": 3
+  },
+  "themes": {
+    "libertadores": "gold",
+    "champions": "blue"
+  },
+  "functionalChecksPassed": 419,
+  "typecheck": "passed",
+  "notes": [
+    "Los perfiles históricos sin ID de Transfermarkt conservan una sola posición principal.",
+    "Las valoraciones de los jugadores conservados no fueron modificadas."
+  ]
+}

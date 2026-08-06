@@ -1,0 +1,11 @@
+GLORIA ETERNA v3.1
+
+- Eliminado el estado público "dato no verificado".
+- Las partidas usan únicamente fichas con dataStatus = reviewed.
+- Los registros avanzados permanecen fuera de las partidas hasta ser auditados.
+- Las condiciones de nacionalidad se limitan a 14 selecciones:
+  Argentina, Brasil, Chile, Colombia, Ecuador, Perú, Uruguay,
+  Alemania, España, Francia, Inglaterra, Italia, Países Bajos y Portugal.
+- Eliminadas condiciones como guineano, luxemburgués y otras nacionalidades externas.
+- Un jugador encontrado que no cumple la condición pierde una vida.
+- Un jugador no encontrado no pierde vida ni suma intento.

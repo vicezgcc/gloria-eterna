@@ -1,0 +1,23 @@
+GLORIA ETERNA v4.8.0 - VALIDACIÓN FINAL
+
+APROBADO
+
+- Política de fuentes: 7000 jugadores procesados.
+- Base: 7000 jugadores, 7000 IDs únicos.
+- Perfiles revisados: 254.
+- IDs de Transfermarkt: 6874.
+- Posiciones: 7327 asignaciones verificadas; 281 perfiles multiposición.
+- Valoraciones: rango 71-98, promedio 77.2, 1697 con 82+, 175 con 90+.
+- Condiciones: 14 tipos de plaza y 10 formaciones comprobadas.
+- Rarezas: 1 dorada, 3 plateadas y 12 comunes por partida.
+- Dorada fallada: no reaparece.
+- Bloqueo de posición: aprobado; la condición activa no cambia al pulsar otra vez.
+- Condiciones accesibles: 100% comunes directas, 94% plateadas directas.
+- Drafts sin condiciones repetidas: 30/30.
+- Goleadores: usuario e históricos mostrados en la simulación; 32 rivales cubiertos.
+- Escudos: 120 clubes y 32 rivales aprobados.
+- Suite funcional: 458 comprobaciones aprobadas.
+- Probabilidad equilibrada de victoria: 38.99%.
+- Promedio de goles: 2.85 por partido.
+- TypeScript motor/datos/componentes: aprobado.
+- Errores finales: ninguno.

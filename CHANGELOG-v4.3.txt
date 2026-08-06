@@ -1,0 +1,15 @@
+GLORIA ETERNA v4.3
+
+- La simulación muestra un resultado visible después de cada elección: ¡GOL!, GOL DEL RIVAL, ¡ATAJADA! o ¡FALLÓ!.
+- El usuario confirma el resultado antes de pasar a la siguiente oportunidad.
+- Los logos de los rivales usan una consulta exacta a PageImages de Wikipedia, caché nueva y fallback con iniciales del club.
+- Valoraciones reconstruidas como balance general de carrera, no como valor de mercado ni estado actual aislado.
+- Escala mínima 70 y máxima 98.
+- 1.602 jugadores tienen 82 o más y 120 tienen 90 o más.
+- João Cancelo: 86.
+- Eden Hazard: 89.
+- Kevin De Bruyne: 92.
+- Cristian Romero: 86.
+- Cada partida contiene exactamente 1 condición dorada y 3 plateadas, priorizadas entre los titulares.
+- Oro: +3; Plata: +1; Común: sin bonificación.
+- La sincronización semanal ya no sobrescribe valoraciones de carrera.

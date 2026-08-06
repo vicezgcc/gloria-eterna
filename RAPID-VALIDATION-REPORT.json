@@ -1,0 +1,77 @@
+{
+  "auditDate": "2026-08-05",
+  "method": "Comparación automatizada masiva con los extractos locales estructurados derivados de Transfermarkt y la base Fjelstul World Cup, más pruebas estructurales y de regresión del juego.",
+  "playersProcessed": 7000,
+  "advancedSourceRecords": 6843,
+  "reviewedRecords": 157,
+  "usableTransfermarktLinks": 6957,
+  "withoutUsableTransfermarktLink": 43,
+  "suspectLinksRemoved": [
+    {
+      "player": "Carlos Alberto Torres",
+      "removedId": 15783,
+      "reason": "El perfil enlazado correspondía a Carlos Alberto Gomes de Jesús."
+    },
+    {
+      "player": "Hugo Sánchez",
+      "removedId": 1086479,
+      "reason": "El perfil enlazado correspondía a Hugo Omar Sánchez Barbosa."
+    },
+    {
+      "player": "Paolo Rossi",
+      "removedId": 116757,
+      "reason": "El ID no existe en el extracto local y no era una vinculación comprobable."
+    }
+  ],
+  "verificationAssertionsMadeConservative": 1933,
+  "verificationChangesByField": {
+    "leagues": 157,
+    "worldCup": 99,
+    "libertadores": 148,
+    "copaAmerica": 126,
+    "afcon": 154,
+    "topScorerIn": 163,
+    "worldCupFinalGoals": 144,
+    "tournamentMvpIn": 157,
+    "oneClubMan": 150,
+    "euro": 131,
+    "champions": 63,
+    "ballonDor": 134,
+    "clubWorldChampion": 71,
+    "leagueTitles": 71,
+    "captainNational": 83,
+    "captainClub": 72,
+    "caps": 10
+  },
+  "structuralResults": {
+    "duplicateIds": 0,
+    "invalidPositions": 0,
+    "invalidRatings": 0,
+    "playersWithMultiplePositions": 105,
+    "ambiguousNameOrAliasKeys": 171
+  },
+  "runtimeSafetyChanges": [
+    "Los hechos positivos presentes se aceptan aunque el campo no tenga cobertura negativa completa.",
+    "Cuando una combinación no está comprobada, la respuesta no quita vida y la condición cambia.",
+    "Se eliminaron tres enlaces de identidad incorrectos para impedir que una sincronización sobrescriba fichas históricas con datos de homónimos."
+  ],
+  "whatWasCrossCheckedAtScale": [
+    "identidad enlazada por ID",
+    "posición principal",
+    "clubes y ligas con apariciones",
+    "internacionalidades disponibles",
+    "Champions",
+    "Libertadores",
+    "Mundial",
+    "goles en finales del Mundial",
+    "premios del Mundial",
+    "valoración dentro de 1-99"
+  ],
+  "limitations": [
+    "Las valoraciones son propias del juego; solo se validó su formato y rango, no una verdad objetiva.",
+    "La extracción masiva aporta principalmente la posición principal. Las posiciones secundarias históricas no están completas para los 7.000 jugadores.",
+    "Capitanías, Eurocopa, Copa América, Copa Africana, MVP no mundialistas y one-club-man no tienen una fuente masiva completa en el paquete actual.",
+    "Esta es una auditoría automática rápida, no una lectura manual de 7.000 biografías.",
+    "Los datos muy recientes pueden retrasarse respecto de fichajes o convocatorias del día."
+  ]
+}

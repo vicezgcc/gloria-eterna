@@ -1,0 +1,14 @@
+GLORIA ETERNA v3.0 — 2026-08-05
+
+- Base ampliada de 150 a 7,000 futbolistas.
+- 6,850 registros avanzados desde datos estructurados.
+- 6,960 registros con identificador de Transfermarkt.
+- Integración de planteles, campeones, goles y premios mundialistas.
+- Estados de verificación independientes por atributo.
+- Los datos no verificados no descuentan vida ni intento.
+- “Jugador no encontrado” no descuenta vida ni intento.
+- Condiciones breves y naturales.
+- Búsqueda indexada y priorización de nombres completos.
+- Homónimos con nombres legales ampliados cuando fue posible.
+- Generación de condiciones optimizada para 7,000 registros.
+- Validador actualizado para la base avanzada.
