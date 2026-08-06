@@ -1,9 +1,0 @@
-GLORIA ETERNA v4.9 — CORRECCIÓN MÓVIL
-
-- Draft completamente responsive en teléfonos.
-- Condición activa aparece primero, seguida de cancha y controles.
-- Eliminado el ancho mínimo de escritorio que causaba desplazamiento lateral.
-- Cancha, posiciones, banco y formulario adaptados a pantallas de 320–480 px.
-- Campo de texto a 16 px para evitar zoom automático en iPhone.
-- Torneo, cronómetro, goleadores, probabilidades y pantalla final adaptados.
-- Motor, jugadores, valoraciones, condiciones y reglas de rareza intactos.

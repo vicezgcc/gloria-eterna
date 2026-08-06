@@ -1,5 +1,5 @@
 import crypto from "node:crypto";
-import { readFile, writeFile } from "node:fs/promises";
+import { readFile, writeFile, mkdir } from "node:fs/promises";
 
 const path = new URL("../src/data/players.json", import.meta.url);
 const players = JSON.parse(await readFile(path, "utf8"));
@@ -95,7 +95,8 @@ const report = {
   errors,
 };
 
-await writeFile(new URL("../RATING-AUDIT-FINAL.json", import.meta.url), JSON.stringify(report, null, 2), "utf8");
+await mkdir(new URL("../reports/", import.meta.url), { recursive: true });
+await writeFile(new URL("../reports/RATING-AUDIT-FINAL.json", import.meta.url), JSON.stringify(report, null, 2), "utf8");
 if (errors.length) {
   console.error("Auditoría final de valoraciones fallida:");
   for (const error of errors) console.error(`- ${error}`);

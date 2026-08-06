@@ -1,5 +1,0 @@
-{
-  "runsPerPosition": 200,
-  "result": "Todas las posiciones generaron 200 condiciones válidas sin conjuntos vacíos.",
-  "note": "La alta proporción de condiciones Oro refleja que varios atributos especiales todavía tienen cobertura positiva parcial; por seguridad, una combinación no comprobada no quita vida."
-}

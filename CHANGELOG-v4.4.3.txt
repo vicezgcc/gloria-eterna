@@ -1,8 +1,0 @@
-GLORIA ETERNA v4.4.3
-
-- La partida sigue incluyendo exactamente 1 condición dorada y 3 plateadas.
-- Fallar una condición dorada no quita vida.
-- La condición dorada fallada se pierde definitivamente y no vuelve a aparecer en la partida.
-- La misma plaza continúa con una condición común.
-- Un jugador no encontrado, un nombre ambiguo o un jugador repetido no consumen la dorada.
-- Las condiciones plateadas conservan su comportamiento protegido anterior.

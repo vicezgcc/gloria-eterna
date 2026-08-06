@@ -3,7 +3,7 @@ import playersData from "../data/players.json";
 import { BENCH_SLOTS } from "../data/formations";
 import { generateCondition } from "../engine/conditions";
 import { consumesGoldenOpportunity, effectiveRarityForSlot, isConditionSlotLocked, replacementRarityAfterProtectedFailure } from "../engine/draftRules";
-import { findPlayers } from "../engine/playerSearch";
+import { findPlayers, formatAmbiguousPlayerChoices } from "../engine/playerSearch";
 import { hybridAcceptedPositions, playerFitsPosition } from "../engine/positions";
 import { createRarityPlan } from "../engine/rarityPlan";
 import type { Club, CompetitionId, ConditionRarity, Formation, GameCondition, GameResult, Player, Position, SquadEntry } from "../types";
@@ -269,7 +269,7 @@ export function GameBoard({ competition, club, formation, onFinish, onExit }: Ga
       return;
     }
     if (matches.length > 1) {
-      setMessage(`Nombre ambiguo: ${matches.map((player) => player.name).join(" / ")}. Escribe el nombre completo.`);
+      setMessage(`Nombre ambiguo: ${formatAmbiguousPlayerChoices(matches)}. Escribe el nombre completo.`);
       setMessageType("error");
       return;
     }

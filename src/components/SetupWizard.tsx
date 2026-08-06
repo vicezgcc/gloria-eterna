@@ -16,6 +16,7 @@ interface SetupWizardProps {
 
 const StoryPanel = () => (
   <aside className="story-panel">
+    <div className="app-version" aria-label="Versión 4.10.1">v4.10.1</div>
     <div className="story-number">01</div>
     <div className="story-kicker">TU HISTORIA EMPIEZA AHORA</div>
     <h1 className="story-title">ARMA EL<br />EQUIPO QUE</h1>

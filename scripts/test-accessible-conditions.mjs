@@ -100,7 +100,8 @@ const summary = {
   uniqueDrafts,
   samples: Object.fromEntries(Object.entries(samples).map(([rarity, items]) => [rarity, items.length])),
 };
-fs.writeFileSync(path.join(root, "ACCESSIBLE-CONDITIONS-REPORT-v4.6.json"), JSON.stringify(summary, null, 2));
+fs.mkdirSync(path.join(root, "reports"), { recursive: true });
+fs.writeFileSync(path.join(root, "reports", "ACCESSIBLE-CONDITIONS-REPORT-v4.10.1.json"), JSON.stringify(summary, null, 2));
 console.log("Condiciones accesibles aprobadas:");
 console.log(`- comunes directas: ${summary.commonDirect}%`);
 console.log(`- plateadas directas: ${summary.silverDirect}%`);

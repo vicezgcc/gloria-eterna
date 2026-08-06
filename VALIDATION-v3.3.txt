@@ -1,6 +1,0 @@
-Base válida: 7000 jugadores, 7000 IDs únicos.
-Curados manualmente: 156.
-Avanzados desde datos estructurados: 6844.
-Con ID de Transfermarkt: 6960.
-Advertencias de alias: 162.
-Regresiones verificadas: Alessandro Del Piero · Paolo Rossi · Leandro Paredes · Rodrigo De Paul · Ander Herrera · Désiré Doué.

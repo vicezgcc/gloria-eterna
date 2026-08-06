@@ -27,7 +27,14 @@ const buildIndex = (players: Player[]): PlayerIndex => {
     const last = parts[parts.length - 1] ?? "";
 
     add(names, full, player);
-    for (const alias of player.aliases) add(aliases, normalizeText(alias), player);
+
+    // Un alias idéntico al nombre oficial no aporta información y puede crear
+    // resultados duplicados si en el futuro se combinan índices de búsqueda.
+    for (const alias of player.aliases) {
+      const normalizedAlias = normalizeText(alias);
+      if (normalizedAlias !== full) add(aliases, normalizedAlias, player);
+    }
+
     add(automatic, last, player);
     if (parts.length > 1) add(automatic, `${parts[0]} ${last}`, player);
   }
@@ -35,8 +42,19 @@ const buildIndex = (players: Player[]): PlayerIndex => {
   return { names, aliases, automatic };
 };
 
-const unique = (players: Player[]) =>
-  Array.from(new Map(players.map((player) => [player.id, player])).values());
+const statusPriority: Record<Player["dataStatus"], number> = {
+  reviewed: 3,
+  advanced: 2,
+  basic: 1,
+};
+
+const uniqueAndStable = (players: Player[]) =>
+  Array.from(new Map(players.map((player) => [player.id, player])).values())
+    .sort((a, b) =>
+      statusPriority[b.dataStatus] - statusPriority[a.dataStatus]
+      || b.rating - a.rating
+      || a.name.localeCompare(b.name, "es")
+      || a.id.localeCompare(b.id));
 
 export const findPlayers = (players: Player[], query: string) => {
   const normalizedQuery = normalizeText(query);
@@ -48,12 +66,27 @@ export const findPlayers = (players: Player[], query: string) => {
     cache.set(players, index);
   }
 
-  // A full registered name always wins over aliases of namesakes.
-  const exactNames = index.names.get(normalizedQuery) ?? [];
-  if (exactNames.length > 0) return unique(exactNames);
+  // Prioridad absoluta: si el usuario escribe exactamente el nombre mostrado
+  // en la ficha, nunca debe competir con los alias de otros futbolistas.
+  const exactNames = uniqueAndStable(index.names.get(normalizedQuery) ?? []);
+  if (exactNames.length > 0) return exactNames;
 
-  const aliasMatches = index.aliases.get(normalizedQuery) ?? [];
-  if (aliasMatches.length > 0) return unique(aliasMatches);
+  const aliasMatches = uniqueAndStable(index.aliases.get(normalizedQuery) ?? []);
+  if (aliasMatches.length > 0) return aliasMatches;
 
-  return unique(index.automatic.get(normalizedQuery) ?? []);
+  return uniqueAndStable(index.automatic.get(normalizedQuery) ?? []);
+};
+
+export const playerChoiceLabel = (player: Player) => {
+  const positions = player.positions.join("/");
+  const club = player.currentClub ?? player.clubs[0];
+  const details = [positions, player.nationality, club].filter(Boolean).join(" · ");
+  return details ? `${player.name} (${details})` : player.name;
+};
+
+export const formatAmbiguousPlayerChoices = (players: Player[], limit = 4) => {
+  const matches = uniqueAndStable(players);
+  const visible = matches.slice(0, limit).map(playerChoiceLabel);
+  const remaining = matches.length - visible.length;
+  return remaining > 0 ? `${visible.join(" / ")} / +${remaining} opciones` : visible.join(" / ");
 };

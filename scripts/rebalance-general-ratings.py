@@ -8,7 +8,9 @@ ROOT = Path(__file__).resolve().parents[1]
 PLAYERS = ROOT / 'src' / 'data' / 'players.json'
 ANCHORS = ROOT / 'scripts' / 'rating-anchors.json'
 BASELINE = ROOT / 'scripts' / 'rating-baseline-v4.9.1.json'
-REPORT = ROOT / 'RATING-AUDIT-v4.10.json'
+REPORTS = ROOT / 'reports'
+REPORTS.mkdir(exist_ok=True)
+REPORT = REPORTS / 'RATING-AUDIT-v4.10.json'
 TODAY = '2026-08-06'
 
 # Correcciones editoriales: nivel individual/jerarquía futbolística, no suma mecánica de trofeos.

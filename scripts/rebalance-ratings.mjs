@@ -1,10 +1,11 @@
-import { readFile, writeFile } from "node:fs/promises";
+import { readFile, writeFile, mkdir } from "node:fs/promises";
 
 const root = new URL("../", import.meta.url);
 const playersPath = new URL("../src/data/players.json", import.meta.url);
 const anchorsPath = new URL("./rating-anchors.json", import.meta.url);
 const baselinePath = new URL("./rating-baseline-v4.9.1.json", import.meta.url);
-const reportPath = new URL("../RATING-AUDIT-v4.10.json", import.meta.url);
+const reportsDir = new URL("../reports/", import.meta.url);
+const reportPath = new URL("../reports/RATING-AUDIT-v4.10.json", import.meta.url);
 
 const players = JSON.parse(await readFile(playersPath, "utf8"));
 const anchors = new Map(Object.entries(JSON.parse(await readFile(anchorsPath, "utf8"))));
@@ -105,6 +106,7 @@ const report = {
   method: "Activos: nivel general reciente; retirados: pico/carrera. Títulos colectivos secundarios y anclajes editoriales para figuras conocidas.",
 };
 
+await mkdir(reportsDir, { recursive: true });
 await writeFile(playersPath, JSON.stringify(players), "utf8");
 await writeFile(reportPath, JSON.stringify(report, null, 2), "utf8");
 console.log(`Valoración general v4.10 aplicada a ${players.length} jugadores; ${changes.length} medias cambiaron.`);

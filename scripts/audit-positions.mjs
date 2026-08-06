@@ -64,7 +64,8 @@ const report = {
   note: "La auditoría comprueba estructura, consistencia y overrides. No sustituye una revisión biográfica manual de cada futbolista.",
   errors,
 };
-fs.writeFileSync(new URL("../POSITION-AUDIT.json", import.meta.url), JSON.stringify(report, null, 2));
+fs.mkdirSync(new URL("../reports/", import.meta.url), { recursive: true });
+fs.writeFileSync(new URL("../reports/POSITION-AUDIT.json", import.meta.url), JSON.stringify(report, null, 2));
 if (errors.length) {
   console.error(`Auditoría de posiciones fallida: ${errors.length} error(es).`);
   for (const error of errors.slice(0, 50)) console.error(`- ${error}`);

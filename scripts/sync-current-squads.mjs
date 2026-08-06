@@ -1,11 +1,12 @@
 import { gunzipSync } from "node:zlib";
-import { readFile, writeFile, stat } from "node:fs/promises";
+import { readFile, writeFile, stat, mkdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
 
 const PLAYERS_URL = process.env.GLORIA_PLAYERS_URL || "https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data/players.csv.gz";
 const PLAYERS_PATH = new URL("../src/data/players.json", import.meta.url);
 const CLUBS_PATH = new URL("../src/data/clubs.ts", import.meta.url);
-const META_PATH = new URL("../CURRENT-SQUADS-STATS.json", import.meta.url);
+const REPORTS_DIR = new URL("../reports/", import.meta.url);
+const META_PATH = new URL("../reports/CURRENT-SQUADS-STATS.json", import.meta.url);
 const POSITION_OVERRIDES_PATH = new URL("./position-overrides.json", import.meta.url);
 const MAX_CACHE_AGE_MS = 7 * 24 * 60 * 60 * 1000;
 
@@ -159,6 +160,7 @@ async function shouldSkip() {
 }
 
 async function main() {
+  await mkdir(REPORTS_DIR, { recursive: true });
   if (await shouldSkip()) {
     console.log("Planteles actuales: caché vigente.");
     return;

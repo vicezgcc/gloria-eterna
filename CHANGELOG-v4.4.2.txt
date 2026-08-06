@@ -1,9 +1,0 @@
-GLORIA ETERNA v4.4.2 — VERSIÓN ESTABLE
-
-- Restaurada la base funcional de v4.3.
-- INICIAR.bat ya no sincroniza ni modifica la base.
-- INICIAR.bat ya no ejecuta auditorías pesadas antes de abrir el juego.
-- Conservadas exactamente las 7.000 fichas y sus valoraciones de v4.3.
-- Conservadas la simulación, 1 dorada, 3 plateadas y los suplentes generales.
-- Corregida la caché de escudos rivales al cambiar de eliminatoria.
-- VALIDAR.bat queda disponible como comprobación opcional.

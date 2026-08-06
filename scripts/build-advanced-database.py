@@ -730,7 +730,8 @@ def main() -> None:
         'one_club_men': sum(p['oneClubMan'] for p in result),
         'file_mb': round(OUTPUT.stat().st_size/1024/1024,2),
     }
-    (ROOT/'DATABASE-STATS.json').write_text(json.dumps(stats,ensure_ascii=False,indent=2),encoding='utf-8')
+    (ROOT/'reports').mkdir(exist_ok=True)
+    (ROOT/'reports'/'DATABASE-STATS.json').write_text(json.dumps(stats,ensure_ascii=False,indent=2),encoding='utf-8')
     print(json.dumps(stats,ensure_ascii=False,indent=2))
 
 if __name__ == '__main__':

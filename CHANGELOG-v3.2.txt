@@ -1,9 +1,0 @@
-GLORIA ETERNA v3.2
-
-- Eliminado el contador visible de respuestas posibles.
-- No existe un máximo artificial de futbolistas válidos por condición.
-- Se acepta cualquier jugador auditado que cumpla la posición y la condición.
-- Las condiciones pueden generarse con una o más respuestas verificadas.
-- La interfaz muestra "RESPUESTAS ABIERTAS" en lugar de una cifra cerrada.
-- Se mantiene la regla de no repetir al mismo futbolista dentro de una plantilla.
-- La plantilla de la partida conserva 16 plazas: 11 titulares y 5 suplentes.

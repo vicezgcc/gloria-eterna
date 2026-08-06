@@ -119,5 +119,6 @@ report = {
     "distribution": dict(sorted(counts.items())),
     "anchors": {name: CAREER_ANCHORS[name] for name in sorted(CAREER_ANCHORS)},
 }
-(ROOT / "RATING-AUDIT-v4.3.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+(ROOT / "reports").mkdir(exist_ok=True)
+(ROOT / "reports" / "RATING-AUDIT-v4.3.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 print(report)

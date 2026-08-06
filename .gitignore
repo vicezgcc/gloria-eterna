@@ -1,5 +1,7 @@
-node_modules
-dist
-.vscode
+node_modules/
+dist/
+reports/
+.vscode/
 .DS_Store
 *.local
+npm-debug.log*

@@ -45,7 +45,7 @@ if (compile.status !== 0) {
 }
 fs.writeFileSync(path.join(temp, "package.json"), '{"type":"commonjs"}');
 const require = createRequire(import.meta.url);
-const { findPlayers } = require(path.join(temp, "engine", "playerSearch.js"));
+const { findPlayers, formatAmbiguousPlayerChoices } = require(path.join(temp, "engine", "playerSearch.js"));
 const { hybridAcceptedPositions, playerFitsPosition } = require(path.join(temp, "engine", "positions.js"));
 const { generateCondition } = require(path.join(temp, "engine", "conditions.js"));
 const { effectiveRarityForSlot, replacementRarityAfterProtectedFailure, consumesGoldenOpportunity, isConditionSlotLocked } = require(path.join(temp, "engine", "draftRules.js"));
@@ -117,6 +117,13 @@ for (const [query, expected] of [
   const matches = findPlayers(players, query);
   check(matches.length === 1 && matches[0].name === expected, `“${query}” encuentra a ${expected}`);
 }
+const marceloMatches = findPlayers(players, "Marcelo");
+check(marceloMatches.length === 1 && marceloMatches[0].id === "marcelo", "El nombre exacto Marcelo selecciona al lateral brasileño sin ambigüedad");
+const marceloGuedesMatches = findPlayers(players, "Marcelo Antonio Guedes Filho");
+check(marceloGuedesMatches.length === 1 && marceloGuedesMatches[0].id === "tm-52920", "El nombre completo distingue a Marcelo Antônio Guedes Filho");
+const ronaldoChoices = findPlayers(players, "Ronaldo");
+const ronaldoLabel = formatAmbiguousPlayerChoices(ronaldoChoices);
+check(ronaldoChoices.length > 1 && ronaldoLabel.includes("Portugal") && ronaldoLabel.includes("Brasil"), "Las ambigüedades muestran posición, nacionalidad y club en vez de nombres repetidos");
 const positions = ["POR", "LD", "DFC", "LI", "MCD", "MC", "MCO", "MD", "MI", "ED", "EI", "SD", "DC"];
 let playerPositionChecks = 0;
 let allRegisteredPositionsPass = true;
@@ -366,7 +373,7 @@ const clubTitles = new Set(clubs.map((club) => club.wikiTitle));
 check(historicalOpponents.every((opponent) => clubTitles.has(opponent.wikiTitle)), "Cada rival usa el título canónico de su club");
 
 const report = {
-  version: "4.10.0-final",
+  version: "4.10.1-final",
   passed: errors.length === 0,
   checksPassed,
   errors,
@@ -389,8 +396,9 @@ const report = {
   },
   simulation: simulationRows,
 };
-fs.writeFileSync(path.join(root, "FINAL-VERIFICATION-REPORT-v4.10.json"), JSON.stringify(report, null, 2));
-fs.writeFileSync(path.join(root, "FINAL-VERIFICATION-REPORT-v4.10.md"), `## Verificación final v4.10\n\n- Estado: **${report.passed ? "APROBADO" : "FALLIDO"}**\n- Comprobaciones aprobadas: **${checksPassed}**\n- Jugadores: **${players.length}**\n- Posiciones individuales comprobadas: **${playerPositionChecks}**\n- Condiciones representativas generadas: **${generatedConditions}**\n- Respuestas comprobadas: **${checkedAnswers}**\n- Formaciones con cuota 1/3: **${formationPlans}/${formations.length}**\n- Draft completo probado: **${fullDraftCompleted ? "sí" : "no"}**\n- Clubes: **${clubs.length}**\n- Rivales históricos: **${historicalOpponents.length}**\n- Firma final de valoraciones: \`${ratingSignature}\`\n- Casos de probabilidad comprobados: **${probabilityCases}**\n- Probabilidad aplicada comprobada: **${(observedProbability * 100).toFixed(1)}%**\n- Frecuencia observada en 5.000 intentos: **${(observedRate * 100).toFixed(1)}%**\n\n## Simulación\n\n${simulationRows.map((row) => `- Equipo ${row.target} vs rival ${row.rivalRating}: ${row.winRate.toFixed(1)}% de victorias.`).join("\n")}\n\n## Errores\n\n${errors.length ? errors.map((error) => `- ${error}`).join("\n") : "Ninguno."}\n`);
+fs.mkdirSync(path.join(root, "reports"), { recursive: true });
+fs.writeFileSync(path.join(root, "reports", "FINAL-VERIFICATION-REPORT-v4.10.1.json"), JSON.stringify(report, null, 2));
+fs.writeFileSync(path.join(root, "reports", "FINAL-VERIFICATION-REPORT-v4.10.1.md"), `## Verificación final v4.10.1\n\n- Estado: **${report.passed ? "APROBADO" : "FALLIDO"}**\n- Comprobaciones aprobadas: **${checksPassed}**\n- Jugadores: **${players.length}**\n- Posiciones individuales comprobadas: **${playerPositionChecks}**\n- Condiciones representativas generadas: **${generatedConditions}**\n- Respuestas comprobadas: **${checkedAnswers}**\n- Formaciones con cuota 1/3: **${formationPlans}/${formations.length}**\n- Draft completo probado: **${fullDraftCompleted ? "sí" : "no"}**\n- Clubes: **${clubs.length}**\n- Rivales históricos: **${historicalOpponents.length}**\n- Firma final de valoraciones: \`${ratingSignature}\`\n- Casos de probabilidad comprobados: **${probabilityCases}**\n- Probabilidad aplicada comprobada: **${(observedProbability * 100).toFixed(1)}%**\n- Frecuencia observada en 5.000 intentos: **${(observedRate * 100).toFixed(1)}%**\n\n## Simulación\n\n${simulationRows.map((row) => `- Equipo ${row.target} vs rival ${row.rivalRating}: ${row.winRate.toFixed(1)}% de victorias.`).join("\n")}\n\n## Errores\n\n${errors.length ? errors.map((error) => `- ${error}`).join("\n") : "Ninguno."}\n`);
 
 fs.rmSync(temp, { recursive: true, force: true });
 if (errors.length) {
