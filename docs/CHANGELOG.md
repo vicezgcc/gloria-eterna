@@ -1,3 +1,11 @@
+# Cambios
+
+## v4.10.2
+- `package-lock.json` se genera y valida automáticamente antes de publicar.
+- GitHub Actions requiere el lock, usa `npm ci` y habilita caché de npm de forma segura.
+- Se añadió `GENERAR-PACKAGE-LOCK.bat`.
+- `INICIAR.bat` usa `npm ci` cuando el lock está disponible.
+
 # Historial reciente
 
 ## v4.10.1 — buscador corregido y repositorio limpio

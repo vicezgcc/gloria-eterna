@@ -1,4 +1,4 @@
-# Gloria Eterna v4.10.1
+# Gloria Eterna v4.10.2
 
 Juego web de draft histórico, conocimiento futbolístico y simulación eliminatoria, construido con React, TypeScript y Vite.
 
@@ -45,3 +45,8 @@ Instrucciones detalladas: `docs/PUBLICAR-EN-GITHUB.md`.
 - `docs/`: políticas, reglas, historial y verificación vigente.
 
 Los informes generados por las validaciones se escriben en `reports/` y no se suben al repositorio.
+
+
+## Instalación reproducible
+
+`PUBLICAR-GITHUB.bat` genera y verifica `package-lock.json` antes de crear el commit. El workflow de GitHub Actions exige ese archivo, activa la caché de npm y usa `npm ci` para instalar exactamente las versiones bloqueadas. También puede generarse por separado con `GENERAR-PACKAGE-LOCK.bat`.

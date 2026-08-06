@@ -17,23 +17,28 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - name: Descargar proyecto
         uses: actions/checkout@v4
+
+      - name: Verificar package-lock
+        shell: bash
+        run: |
+          test -f package-lock.json || {
+            echo "ERROR: falta package-lock.json. Ejecute PUBLICAR-GITHUB.bat desde la carpeta del juego."
+            exit 1
+          }
 
       - name: Preparar Node
         uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
+          cache-dependency-path: package-lock.json
 
-      - name: Instalar dependencias
-        shell: bash
-        run: |
-          if [ -f package-lock.json ]; then
-            npm ci --no-audit --no-fund
-          else
-            npm install --no-audit --no-fund
-          fi
+      - name: Instalar dependencias reproducibles
+        run: npm ci --no-audit --no-fund
 
       - name: Compilar juego
         run: npm run build
